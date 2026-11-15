@@ -1,0 +1,52 @@
+{
+  "title": "Search",
+  "sections": [
+    {
+      "id": "results",
+      "type": "collection_grid",
+      "props": {
+        "eyebrow": "",
+        "heading": "",
+        "link_label": "",
+        "products": {
+          "from": "search",
+          "limit": 24
+        },
+        "layout": "grid",
+        "columns": "4",
+        "show_search": "show",
+        "show_filters": "hide",
+        "link_href": "/products",
+        "show_count": "show",
+        "show_sort": "show",
+        "filters_at": "sidebar",
+        "promo_position": "none",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "popular-now",
+      "type": "collection_grid",
+      "props": {
+        "eyebrow": "",
+        "heading": "Popular right now",
+        "link_label": "View all",
+        "link_href": "/products",
+        "products": {
+          "from": "all",
+          "sort": "best_selling",
+          "limit": 8
+        },
+        "layout": "row",
+        "columns": "4",
+        "show_count": "show",
+        "show_sort": "show",
+        "show_filters": "show",
+        "filters_at": "sidebar",
+        "show_search": "hide",
+        "promo_position": "none",
+        "tone": "page"
+      }
+    }
+  ]
+}

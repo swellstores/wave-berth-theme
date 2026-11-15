@@ -1,0 +1,21 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": [
+    {
+      "id": "announcement",
+      "type": "announcement",
+      "props": {}
+    },
+    {
+      "id": "header",
+      "type": "mega_header",
+      "props": {
+        "menu": "main_menu",
+        "layout": "left",
+        "over_hero": "no",
+        "promos": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": [
+    {
+      "id": "services",
+      "type": "service_points",
+      "props": {
+        "auto": "show",
+        "items": [],
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "props": {
+        "menu": "footer_menu",
+        "layout": "columns",
+        "newsletter": "show"
+      }
+    }
+  ]
+}

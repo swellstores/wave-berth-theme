@@ -1,0 +1,183 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "image_hero",
+      "props": {
+        "heading": "Furniture and lighting for rooms you love",
+        "text": "Considered pieces for every room in the house.",
+        "primary_label": "Shop new arrivals",
+        "primary_href": "/products?sort=newest",
+        "secondary_label": "Shop by room",
+        "secondary_href": "/categories",
+        "layout": "overlay",
+        "height": "tall",
+        "position": "bottom_left",
+        "fade": "soft",
+        "photo_side": "right"
+      }
+    },
+    {
+      "id": "rooms",
+      "type": "room_tiles",
+      "props": {
+        "eyebrow": "Rooms",
+        "heading": "Shop by room",
+        "link_label": "All categories",
+        "link_href": "/categories",
+        "source": "categories",
+        "collections": {
+          "from": "top",
+          "limit": 6
+        },
+        "layout": "row",
+        "shape": "portrait",
+        "names": "over",
+        "columns": "4",
+        "page_list": "no",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "new-arrivals",
+      "type": "collection_grid",
+      "props": {
+        "eyebrow": "Just in",
+        "heading": "New arrivals",
+        "link_label": "View all",
+        "link_href": "/products?sort=newest",
+        "products": {
+          "from": "all",
+          "sort": "newest",
+          "limit": 8
+        },
+        "layout": "row",
+        "columns": "4",
+        "show_count": "show",
+        "show_sort": "show",
+        "show_filters": "show",
+        "filters_at": "sidebar",
+        "show_search": "hide",
+        "promo_position": "none",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "room",
+      "type": "shop_the_room",
+      "props": {
+        "eyebrow": "Shop the room",
+        "heading": "Put together, piece by piece",
+        "text": "Select a piece in the photo to see it and add it to your cart.",
+        "layout": "photo_left",
+        "tone": "muted"
+      },
+      "blocks": [
+        {
+          "id": "pin-1",
+          "type": "hotspot",
+          "props": {
+            "x": "30",
+            "y": "65"
+          }
+        },
+        {
+          "id": "pin-2",
+          "type": "hotspot",
+          "props": {
+            "x": "55",
+            "y": "45"
+          }
+        },
+        {
+          "id": "pin-3",
+          "type": "hotspot",
+          "props": {
+            "x": "80",
+            "y": "70"
+          }
+        }
+      ]
+    },
+    {
+      "id": "best-sellers",
+      "type": "collection_grid",
+      "props": {
+        "eyebrow": "Most loved",
+        "heading": "Best sellers",
+        "link_label": "Shop all",
+        "link_href": "/products",
+        "products": {
+          "from": "all",
+          "sort": "best_selling",
+          "limit": 4
+        },
+        "layout": "grid",
+        "columns": "4",
+        "show_count": "show",
+        "show_sort": "show",
+        "show_filters": "show",
+        "filters_at": "sidebar",
+        "show_search": "hide",
+        "promo_position": "none",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "craft",
+      "type": "story_split",
+      "props": {
+        "eyebrow": "Our craft",
+        "heading": "Made to be lived with",
+        "text": "Every piece is chosen for how it looks, how it feels and how well it lasts.",
+        "shape": "portrait",
+        "layout": "left",
+        "points": [],
+        "tone": "page"
+      }
+    },
+    {
+      "id": "inspiration",
+      "type": "lookbook_grid",
+      "props": {
+        "eyebrow": "Inspiration",
+        "heading": "Rooms to inspire",
+        "layout": "mosaic",
+        "tone": "page",
+        "items": [
+          {
+            "caption": "Living room",
+            "size": "tall"
+          },
+          {
+            "caption": "Bedroom",
+            "size": "regular"
+          },
+          {
+            "caption": "Dining",
+            "size": "regular"
+          },
+          {
+            "caption": "Reading corner",
+            "size": "wide"
+          }
+        ]
+      }
+    },
+    {
+      "id": "showroom",
+      "type": "showroom_cta",
+      "props": {
+        "eyebrow": "Visit us",
+        "heading": "See it in person",
+        "text": "Come and see the pieces up close, or talk to us about your room.",
+        "show_contact": "show",
+        "layout": "right",
+        "tone": "dark",
+        "hours": [],
+        "link_label": "Book an appointment"
+      }
+    }
+  ]
+}

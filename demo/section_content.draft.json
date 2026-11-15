@@ -1,0 +1,205 @@
+[
+  {
+    "_check": "over_hero \"yes\" puts the header over the home hero photo, which the home entry below sets (image \"hero\").",
+    "groups": ["header"],
+    "sections": {
+      "header": {
+        "over_hero": "yes",
+        "promos": [
+          {
+            "item": "Shop",
+            "image": { "$image": "menu-shop" },
+            "heading": "The living room edit",
+            "link_label": "Shop the living room",
+            "link_href": "/categories/living-room"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "groups": ["footer"],
+    "sections": {
+      "services": {
+        "items": [
+          { "icon": "ruler", "title": "Free design help", "text": "Plan your room with us", "link_href": "/pages/contact" },
+          { "icon": "leaf", "title": "Free samples", "text": "Fabrics and finishes, in two or three days", "link_href": "/pages/samples" }
+        ]
+      }
+    }
+  },
+  {
+    "_check": "The room pins are 5% steps from room-living's prompt composition: after generating it, check each pin sits on its piece and move it if not.",
+    "templates": ["home"],
+    "sections": {
+      "hero": {
+        "image": { "$image": "hero" },
+        "heading": "Furniture and light, made by the sea",
+        "text": "Sofas, beds and tables built in our Maine workshop, in oak, linen and wool, and made to last for decades.",
+        "primary_label": "Shop the collection",
+        "primary_href": "/products",
+        "secondary_label": "Shop by room",
+        "secondary_href": "/categories"
+      },
+      "rooms": {
+        "collections": { "from": "collections", "collections": ["living-room", "bedroom", "dining", "lighting", "outdoor"] }
+      },
+      "new-arrivals": {
+        "products": { "from": "products", "products": ["arlo-corner-sofa", "linden-lounge-chair", "buoy-glass-pendant", "jetty-teak-lounge-chair", "dune-ceramic-table-lamp", "fold-lambswool-throw", "rib-dining-chair", "pelle-leather-armchair"] }
+      },
+      "room": {
+        "image": { "$image": "room-living" },
+        "link_label": "Shop the living room",
+        "link_href": "/categories/living-room"
+      },
+      "best-sellers": {
+        "products": { "from": "products", "products": ["arlo-three-seat-sofa", "harbor-oak-bed", "keel-oak-dining-table", "halo-arc-floor-lamp"] }
+      },
+      "craft": {
+        "image": { "$image": "craft" },
+        "eyebrow": "Our workshop",
+        "heading": "Made by hand, by the water",
+        "text": "Every piece is cut, joined and upholstered to order by our team of eleven, in white oak, linen and wool.",
+        "points": [
+          { "icon": "leaf", "title": "Responsibly sourced oak", "text": "From forests we know" },
+          { "icon": "shield", "title": "25-year frame guarantee", "text": "On every sofa, chair and bed" },
+          { "icon": "ruler", "title": "Made to order", "text": "Usually in six to ten weeks" },
+          { "icon": "return", "title": "100-night home trial", "text": "On sofas and beds" }
+        ],
+        "link_label": "Our story",
+        "link_href": "/pages/about"
+      },
+      "inspiration": {
+        "items": [
+          { "image": { "$image": "room-living" }, "caption": "Living room", "size": "tall", "link_href": "/categories/living-room" },
+          { "image": { "$image": "room-bedroom" }, "caption": "Bedroom", "size": "regular", "link_href": "/categories/bedroom" },
+          { "image": { "$image": "room-dining" }, "caption": "Dining", "size": "regular", "link_href": "/categories/dining" },
+          { "image": { "$image": "category/outdoor" }, "caption": "Outdoor", "size": "wide", "link_href": "/categories/outdoor" }
+        ],
+        "link_label": "More inspiration",
+        "link_href": "/pages/inspiration"
+      },
+      "showroom": {
+        "image": { "$image": "showroom" },
+        "heading": "Visit the workshop",
+        "address": "118 Mill Cove Road\nBath, ME 04530",
+        "hours": [
+          { "days": "Tue–Sat", "time": "10:00–17:00" },
+          { "days": "Sun", "time": "11:00–16:00" }
+        ],
+        "link_label": "Book a visit",
+        "link_href": "/pages/contact"
+      }
+    },
+    "blocks": {
+      "room": [
+        { "id": "pin-1", "type": "hotspot", "props": { "product": "arlo-three-seat-sofa", "x": "40", "y": "55" } },
+        { "id": "pin-2", "type": "hotspot", "props": { "product": "bowen-oak-coffee-table", "x": "50", "y": "75" } },
+        { "id": "pin-3", "type": "hotspot", "props": { "product": "halo-arc-floor-lamp", "x": "80", "y": "40" } }
+      ]
+    }
+  },
+  {
+    "templates": ["product"],
+    "sections": {
+      "main": {
+        "samples_note": "Free samples usually arrive in two or three days.",
+        "delivery_returns": "Large pieces are delivered by our own two-person team, placed in the room of your choice and assembled. Small pieces ship by parcel.\n\nReturn anything within 30 days; sofas and beds have a 100-night home trial."
+      },
+      "dimensions": {
+        "note": "Measurements are approximate, taken at the widest point."
+      }
+    }
+  },
+  {
+    "templates": ["collection"],
+    "sections": {
+      "products": {
+        "promo_position": "3",
+        "promo_image": { "$image": "category/samples" },
+        "promo_heading": "Free fabric and finish samples",
+        "promo_text": "See them in your own light before you choose.",
+        "promo_label": "Order samples",
+        "promo_href": "/pages/samples"
+      }
+    }
+  },
+  {
+    "templates": ["cart"],
+    "sections": {
+      "delivery": {
+        "text": "Large pieces are delivered by our own two-person team. We call to book a time once your piece is ready.",
+        "link_label": "Delivery and returns",
+        "link_href": "/pages/delivery-returns"
+      }
+    }
+  },
+  {
+    "templates": ["page.about"],
+    "sections": {
+      "craft": {
+        "image": { "$image": "craft" }
+      },
+      "showroom": {
+        "image": { "$image": "showroom" },
+        "address": "118 Mill Cove Road\nBath, ME 04530",
+        "hours": [
+          { "days": "Tue–Sat", "time": "10:00–17:00" },
+          { "days": "Sun", "time": "11:00–16:00" }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.contact"],
+    "sections": {
+      "showroom": {
+        "image": { "$image": "showroom" },
+        "address": "118 Mill Cove Road\nBath, ME 04530",
+        "hours": [
+          { "days": "Tue–Sat", "time": "10:00–17:00" },
+          { "days": "Sun", "time": "11:00–16:00" }
+        ],
+        "link_label": "Email us",
+        "link_href": "mailto:hello@saltbarrow.example"
+      }
+    }
+  },
+  {
+    "_check": "The room pins are 5% steps from room-dining's and room-bedroom's prompt compositions: after generating them, check each pin sits on its piece and move it if not.",
+    "templates": ["page.inspiration"],
+    "sections": {
+      "room-1": {
+        "image": { "$image": "room-dining" },
+        "eyebrow": "The dining room",
+        "heading": "Long dinners, easy chairs"
+      },
+      "room-2": {
+        "image": { "$image": "room-bedroom" }
+      },
+      "lookbook": {
+        "items": [
+          { "image": { "$image": "category/living-room" }, "caption": "Living room", "size": "tall", "link_href": "/categories/living-room" },
+          { "image": { "$image": "category/lighting" }, "caption": "Lighting", "size": "regular", "link_href": "/categories/lighting" },
+          { "image": { "$image": "showroom" }, "caption": "Visit the workshop", "size": "regular", "link_href": "/pages/contact" },
+          { "image": { "$image": "category/outdoor" }, "caption": "Outdoor", "size": "wide", "link_href": "/categories/outdoor" }
+        ]
+      },
+      "best-sellers": {
+        "products": { "from": "products", "products": ["arlo-three-seat-sofa", "harbor-oak-bed", "keel-oak-dining-table", "halo-arc-floor-lamp"] }
+      }
+    },
+    "blocks": {
+      "room-1": [
+        { "id": "pin-1", "type": "hotspot", "props": { "product": "keel-oak-dining-table", "x": "50", "y": "70" } },
+        { "id": "pin-2", "type": "hotspot", "props": { "product": "rib-dining-chair", "x": "20", "y": "75" } },
+        { "id": "pin-3", "type": "hotspot", "props": { "product": "buoy-glass-pendant", "x": "50", "y": "20" } }
+      ],
+      "room-2": [
+        { "id": "pin-1", "type": "hotspot", "props": { "product": "harbor-oak-bed", "x": "60", "y": "65" } },
+        { "id": "pin-2", "type": "hotspot", "props": { "product": "sill-bedside-table", "x": "20", "y": "70" } },
+        { "id": "pin-3", "type": "hotspot", "props": { "product": "dune-ceramic-table-lamp", "x": "20", "y": "45" } }
+      ]
+    }
+  }
+]

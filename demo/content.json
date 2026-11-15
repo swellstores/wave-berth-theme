@@ -1,0 +1,3192 @@
+{
+  "format": 1,
+  "theme": "theme-home",
+  "store": {
+    "name": "Saltbarrow",
+    "tagline": "Furniture and light, made by the sea.",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "hello@saltbarrow.example",
+    "phone": "+1 207 555 0148",
+    "address": {
+      "address1": "118 Mill Cove Road",
+      "city": "Bath",
+      "state": "ME",
+      "zip": "04530",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA"
+    ],
+    "voice": "Warm, plain-spoken and exact, like a maker showing you round the workshop: short sentences, real materials (oak, linen, wool, brass, glass), honest lead times, practical advice. No hype, no exclamation marks, no superlatives. Coastal in feeling, never nautical kitsch.",
+    "policies": {
+      "refund": "You can return anything in its original condition within 30 days of delivery for a full refund. Sofas and beds come with a 100-night home trial: if one is not right, we collect it and refund you, less a $150 collection fee. Pieces made to order in a fabric outside our range, and opened bedding, are final sale. Start a return by emailing hello@saltbarrow.example with your order number.",
+      "shipping": "We deliver across the United States and Canada. Lighting, textiles and small pieces ship by parcel and usually arrive within five working days. Sofas, beds, dining tables and other large pieces are delivered by our own two-person team, who bring them to the room of your choice, unpack and assemble them and take the packaging away. Made-to-order pieces show their lead time on each product page; we call to book delivery once your piece is ready. Delivery costs are shown at checkout.",
+      "privacy": "We collect only what we need to make and deliver your order and to answer your questions: your name, contact details, delivery address and order history. Payments are handled by our payment provider; we never see or store your card number. We send emails only if you ask us to, and every email has a way to unsubscribe. We never sell your information. To see, correct or delete what we hold about you, email hello@saltbarrow.example.",
+      "terms": "These terms cover purchases from Saltbarrow, 118 Mill Cove Road, Bath, ME 04530. Prices are in US dollars and include our work and materials; taxes and delivery are shown at checkout. Because our pieces are made by hand from natural materials, colours, grain and texture vary slightly from the photos and from one piece to the next; this is not a defect. Lead times are our best estimate and we will tell you promptly about any delay. Frames carry a 25-year guarantee against defects in workmanship."
+    }
+  },
+  "art_direction": "Real-photo interior and product photography for Saltbarrow, a small coastal furniture and lighting workshop. Light: soft natural daylight from large windows, morning or late afternoon, gentle long shadows; dusk scenes lit only by warm lamps with deep blue twilight outside; never flash or harsh sun. Palette: warm limestone and plaster whites, oat and sand linens, pale and smoked oak, honey and weathered silver teak, aged brass, with deep spruce green, moss and slate blue as quiet accents; calm and muted, never saturated or neon. Rooms: limewashed plaster walls, wide pale oak floorboards, linen curtains, very few objects; uncluttered, lived-in and elegant; coastal in feeling but never nautical-themed. Products: shot alone on a seamless warm plaster-white background with a soft floor shadow, true proportions, crisp detail of wood grain and fabric weave. Lens and framing: 35–50 mm at eye level for rooms, slightly elevated for tables and textiles; straight verticals; shallow depth of field only on close-up details. Mood: quiet, warm, considered, crafted by hand. Avoid: any text, letters, numbers, logos, labels, tags, signage, watermarks or brand marks; people or faces (hands only when asked); anchors, ropes, shells, stripes or other nautical clichés; clutter; distorted or extra furniture legs and cushions; plastic or CGI look; heavy HDR; oversaturated colour.",
+  "attributes": [
+    {
+      "id": "designer",
+      "name": "Designer",
+      "type": "text",
+      "visible": true,
+      "filterable": true,
+      "values": []
+    },
+    {
+      "id": "width",
+      "name": "Width",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "depth",
+      "name": "Depth",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "height",
+      "name": "Height",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "seat_height",
+      "name": "Seat height",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "diameter",
+      "name": "Diameter",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "length",
+      "name": "Length",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "weight",
+      "name": "Weight",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "lead_time",
+      "name": "Lead time",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "White glove",
+        "Two-person delivery",
+        "Parcel"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "material",
+      "name": "Material",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Upholstered",
+        "Oak",
+        "Teak",
+        "Leather",
+        "Washed linen",
+        "Stone-washed linen",
+        "Lambswool",
+        "Hand-knotted wool",
+        "Rattan",
+        "Blown glass",
+        "Stoneware",
+        "Brass"
+      ]
+    },
+    {
+      "id": "care",
+      "name": "Care",
+      "type": "textarea",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "style",
+      "name": "Style",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Coastal",
+        "Mid-century",
+        "Modern rustic"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "living-room",
+      "name": "Living room",
+      "description": "Deep sofas, reading chairs and the oak tables, rugs and textiles that go around them.",
+      "parent": null,
+      "image": {
+        "prompt": "Interior photo of a calm coastal living room seen straight on: a deep low oat boucle sofa with a slim oak plinth base centred against a limewashed plaster wall, a round oak coffee table, a pale wool rug, linen curtains, soft morning light. The main furniture is grouped in the centre of the frame so it crops well to a tall portrait.",
+        "alt": "A low oat boucle sofa, a round oak coffee table and a pale wool rug in a calm coastal living room",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "bedroom",
+      "name": "Bedroom",
+      "description": "Low oak beds, bedside tables and stone-washed linen for slow mornings.",
+      "parent": null,
+      "image": {
+        "prompt": "Interior photo of a serene bedroom: a low oak bed with a flax linen headboard centred against a pale plaster wall, chalk-white linen bedding, a small oak bedside table with a ceramic lamp, gentle light through sheer linen curtains. Furniture centred in the frame.",
+        "alt": "A low oak bed with a flax linen headboard, white linen bedding and a ceramic lamp beside it",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "dining",
+      "name": "Dining",
+      "description": "Long oak tables, spindle-back chairs and benches for dinners that run late.",
+      "parent": null,
+      "image": {
+        "prompt": "Interior photo of a bright dining room: a long oak dining table with a boat-shaped top and spindle-back oak chairs, centred, a large clear glass globe pendant above, white plaster walls and a tall window with afternoon light. Furniture centred in the frame.",
+        "alt": "A long oak dining table and spindle-back chairs under a clear glass globe pendant",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "lighting",
+      "name": "Lighting",
+      "description": "Hand-blown glass, woven rattan, stoneware and brass, for light in layers.",
+      "parent": null,
+      "image": {
+        "prompt": "Interior photo at dusk of a quiet corner lit in layers: a clear hand-blown glass globe pendant, a brass arc floor lamp and a sand-glazed ceramic table lamp on an oak side table, all glowing warmly against limewashed walls, deep blue twilight outside the window. Lights grouped in the centre of the frame.",
+        "alt": "A glass globe pendant, a brass arc lamp and a ceramic table lamp glowing in a corner at dusk",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "outdoor",
+      "name": "Outdoor",
+      "description": "Teak lounge chairs and tables that weather to silver by the sea.",
+      "parent": null,
+      "image": {
+        "prompt": "Exterior photo of a weathered wooden deck by grassy dunes in soft evening light: a low teak lounge chair with sand-coloured cushions and a slatted teak dining table, centred, the sea a pale line in the distance. No people.",
+        "alt": "A teak lounge chair and a slatted teak dining table on a weathered deck by the dunes",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "samples",
+      "name": "Samples",
+      "description": "Fabric and finish samples to see and feel at home before you choose.",
+      "parent": null,
+      "image": {
+        "prompt": "Top-down photo of fabric and wood samples fanned out on a pale linen-covered table: square swatches of oat boucle, flax linen, charcoal wool and moss velvet with pinked edges, and small blocks of natural and smoked oak, soft daylight.",
+        "alt": "Swatches of oat boucle, flax linen, charcoal wool and moss velvet, with blocks of natural and smoked oak",
+        "size": "1536x1024"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "arlo-three-seat-sofa",
+      "name": "Arlo Three-Seat Sofa",
+      "description_html": "<p>A deep, low sofa for long evenings: feather-wrapped cushions over a solid oak frame, with arms wide enough to rest a cup on.</p><h3>Construction</h3><ul><li>Kiln-dried oak frame, glued and dowelled by hand</li><li>Sprung seat with feather-wrapped foam cushions</li><li>Zip-off covers in four of our fabrics</li></ul><h3>Comfort</h3><p>A medium-soft seat that settles in over the first few weeks, and a back low enough to keep the room open.</p>",
+      "price": 2400,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "sofa",
+        "made-to-order",
+        "bestseller"
+      ],
+      "attributes": {
+        "designer": "Mara Ellison",
+        "width": "86.5 in",
+        "depth": "38.5 in",
+        "height": "30 in",
+        "seat_height": "17.5 in",
+        "weight": "132 lb",
+        "lead_time": "6–8 weeks",
+        "delivery": "White glove",
+        "assembly": "No assembly needed",
+        "material": "Upholstered",
+        "care": "Covers zip off. Wash linen and wool cool; dry-clean boucle and velvet.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Fabric",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Boucle Oat",
+              "price": 0,
+              "color": "#d9cfbf"
+            },
+            {
+              "name": "Linen Flax",
+              "price": 0,
+              "color": "#c2b49a"
+            },
+            {
+              "name": "Wool Charcoal",
+              "price": 0,
+              "color": "#4a4946"
+            },
+            {
+              "name": "Velvet Moss",
+              "price": 0,
+              "color": "#5b6b4f"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 14,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "bowen-oak-coffee-table",
+        "halo-arc-floor-lamp",
+        "shoal-wool-rug"
+      ],
+      "cross_sells": [
+        {
+          "product": "cove-linen-cushion-cover",
+          "discount_percent": null
+        },
+        {
+          "product": "fold-lambswool-throw",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Studio product photo of a deep, low three-seat sofa with wide square arms, a slim solid oak plinth base and loose feather-wrapped seat and back cushions, upholstered in a soft oat-coloured boucle, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Arlo three-seat sofa in oat boucle",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Lifestyle interior photo: a deep, low three-seat sofa with wide square arms, a slim solid oak plinth base and loose feather-wrapped seat and back cushions in oat boucle against a limewashed plaster wall, a round oak coffee table in front, morning light from a tall window on the left, wide oak floorboards.",
+          "alt": "Arlo sofa in a sunlit living room",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "arlo-corner-sofa",
+      "name": "Arlo Corner Sofa",
+      "description_html": "<p>Everything we love about the Arlo, made for sprawling: an L-shaped corner sofa with a chaise end deep enough for an afternoon nap.</p><h3>Construction</h3><ul><li>Two sections on solid oak plinths, joined in your room by our team</li><li>Feather-wrapped cushions, zip-off covers</li><li>Choose which side the chaise sits on</li></ul>",
+      "price": 3600,
+      "sale_price": 3240,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "sofa",
+        "made-to-order",
+        "sale"
+      ],
+      "attributes": {
+        "designer": "Mara Ellison",
+        "width": "110 in",
+        "depth": "88 in",
+        "height": "30 in",
+        "seat_height": "17.5 in",
+        "lead_time": "8–10 weeks",
+        "delivery": "White glove",
+        "assembly": "Two sections, joined by our team",
+        "material": "Upholstered",
+        "care": "Covers zip off. Wash linen and wool cool; dry-clean boucle and velvet.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Fabric",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Boucle Oat",
+              "price": 0,
+              "color": "#d9cfbf"
+            },
+            {
+              "name": "Linen Flax",
+              "price": 0,
+              "color": "#c2b49a"
+            },
+            {
+              "name": "Wool Charcoal",
+              "price": 0,
+              "color": "#4a4946"
+            },
+            {
+              "name": "Velvet Moss",
+              "price": 0,
+              "color": "#5b6b4f"
+            }
+          ]
+        },
+        {
+          "name": "Chaise side",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Left-hand chaise",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Right-hand chaise",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 6,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "bowen-oak-coffee-table",
+        "shoal-wool-rug"
+      ],
+      "cross_sells": [
+        {
+          "product": "cove-linen-cushion-cover",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Studio product photo of a deep, low L-shaped corner sofa with a chaise end, wide square arms, slim solid oak plinth base and loose feather-wrapped cushions, upholstered in flax-coloured linen, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Arlo corner sofa in flax linen",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "wren-loveseat",
+      "name": "Wren Loveseat",
+      "description_html": "<p>A compact two-seater with a gently curved back, tapered oak legs and a seat made for two people and one dog.</p><h3>Construction</h3><ul><li>Solid oak legs and frame</li><li>Fixed back, loose seat cushion</li><li>Fits through a standard doorway without removing the legs</li></ul>",
+      "price": 1650,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "sofa",
+        "small-space"
+      ],
+      "attributes": {
+        "designer": "Mara Ellison",
+        "width": "62 in",
+        "depth": "34 in",
+        "height": "31 in",
+        "seat_height": "18 in",
+        "lead_time": "6–8 weeks",
+        "delivery": "White glove",
+        "assembly": "Legs screw on, 5 minutes",
+        "material": "Upholstered",
+        "care": "Vacuum weekly with a soft brush; spot-clean with a damp cloth.",
+        "style": "Mid-century"
+      },
+      "options": [
+        {
+          "name": "Fabric",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Boucle Oat",
+              "price": 0,
+              "color": "#d9cfbf"
+            },
+            {
+              "name": "Linen Flax",
+              "price": 0,
+              "color": "#c2b49a"
+            },
+            {
+              "name": "Velvet Moss",
+              "price": 0,
+              "color": "#5b6b4f"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 9,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "moor-side-table",
+        "dune-ceramic-table-lamp"
+      ],
+      "cross_sells": [
+        {
+          "product": "cove-linen-cushion-cover",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Studio product photo of a compact two-seat loveseat with a gently curved upholstered back, one loose seat cushion and slim tapered oak legs, upholstered in deep moss-green velvet, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Wren loveseat in moss velvet",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "linden-lounge-chair",
+      "name": "Linden Lounge Chair",
+      "description_html": "<p>A low, generous reading chair with a sloped back and wide arms. Our next batch is in the workshop now; pre-order to reserve yours.</p><h3>Construction</h3><ul><li>Solid oak frame with exposed, softly rounded arms</li><li>Webbed seat with a thick wool-wrapped cushion</li><li>Made in small batches of twelve</li></ul>",
+      "price": 1150,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "armchair",
+        "made-to-order",
+        "pre-order"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "31 in",
+        "depth": "35 in",
+        "height": "29 in",
+        "seat_height": "16 in",
+        "lead_time": "10–12 weeks",
+        "delivery": "White glove",
+        "assembly": "No assembly needed",
+        "material": "Upholstered",
+        "care": "Oil the oak arms once a year; vacuum the cushion with a soft brush.",
+        "style": "Mid-century"
+      },
+      "options": [
+        {
+          "name": "Fabric",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Wool Charcoal",
+              "price": 0,
+              "color": "#4a4946"
+            },
+            {
+              "name": "Boucle Oat",
+              "price": 0,
+              "color": "#d9cfbf"
+            },
+            {
+              "name": "Velvet Moss",
+              "price": 0,
+              "color": "#5b6b4f"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "moor-side-table",
+        "halo-arc-floor-lamp"
+      ],
+      "cross_sells": [
+        {
+          "product": "fold-lambswool-throw",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Studio product photo of a low lounge armchair with an exposed solid oak frame, softly rounded wide wooden arms, a sloped back and thick charcoal wool cushions, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Linden lounge chair in charcoal wool",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pelle-leather-armchair",
+      "name": "Pelle Leather Armchair",
+      "description_html": "<p>A small leather armchair that wears in like a good satchel. Sold out for now; a new run of hides arrives in the spring.</p><h3>Construction</h3><ul><li>Vegetable-tanned leather over a solid oak frame</li><li>Sling seat with a removable cushion</li></ul>",
+      "price": 890,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "armchair",
+        "leather"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "27 in",
+        "depth": "30 in",
+        "height": "30 in",
+        "seat_height": "17 in",
+        "lead_time": "6–8 weeks",
+        "delivery": "Two-person delivery",
+        "assembly": "No assembly needed",
+        "material": "Leather",
+        "care": "Condition the leather twice a year; keep out of direct sun.",
+        "style": "Mid-century"
+      },
+      "options": [
+        {
+          "name": "Leather",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Cognac",
+              "price": 0,
+              "color": "#8a5a3b"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#24221f"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "moor-side-table"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a compact leather sling armchair with a solid oak frame, a cognac vegetable-tanned leather seat and back, and a loose leather cushion, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Pelle armchair in cognac leather",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "bowen-oak-coffee-table",
+      "name": "Bowen Oak Coffee Table",
+      "description_html": "<p>A round coffee table with a thick, softened top and three turned legs: solid enough to put your feet on, light enough to move.</p><h3>Construction</h3><ul><li>Solid white oak top, 1.5 in thick</li><li>Turned legs, screw-in</li><li>Finished with a hard-wearing natural oil</li></ul>",
+      "price": 780,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "table"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "height": "15 in",
+        "diameter": "36 in",
+        "lead_time": "2–3 weeks",
+        "delivery": "Two-person delivery",
+        "assembly": "Legs screw on, 5 minutes",
+        "material": "Oak",
+        "care": "Wipe with a damp cloth; re-oil once a year.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural oak",
+              "price": 0,
+              "color": "#c8a77c"
+            },
+            {
+              "name": "Smoked oak",
+              "price": 0,
+              "color": "#6b4f3a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 11,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "moor-side-table"
+      ],
+      "cross_sells": [
+        {
+          "product": "shoal-wool-rug",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Studio product photo of a low round solid oak coffee table with a thick softened top and three turned legs, natural oiled finish, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Bowen round oak coffee table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "moor-side-table",
+      "name": "Moor Side Table",
+      "description_html": "<p>A small drum side table in solid oak, the right height for a lamp, a book and a cup of tea.</p>",
+      "price": 320,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "table",
+        "small-space"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "height": "20 in",
+        "diameter": "18 in",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Oak",
+        "care": "Wipe with a damp cloth; re-oil once a year.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural oak",
+              "price": 0,
+              "color": "#c8a77c"
+            },
+            {
+              "name": "Smoked oak",
+              "price": 0,
+              "color": "#6b4f3a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 24,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "dune-ceramic-table-lamp"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a small round drum-shaped side table in solid smoked oak with a recessed base, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Moor side table in smoked oak",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "shoal-wool-rug",
+      "name": "Shoal Wool Rug",
+      "description_html": "<p>A hand-knotted wool rug with a low, slightly uneven pile and a quiet tone-on-tone ridge pattern, like sand after the tide goes out.</p><h3>Made by hand</h3><p>Knotted by a family workshop we have worked with for years, then washed and sun-dried.</p>",
+      "price": 680,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "rug",
+        "textiles"
+      ],
+      "attributes": {
+        "height": "0.4 in pile",
+        "lead_time": "2–3 weeks",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Hand-knotted wool",
+        "care": "Vacuum without the beater bar; rotate twice a year.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "5 × 8 ft",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "8 × 10 ft",
+              "price": 440,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Driftwood",
+              "price": 0,
+              "color": "#b8a991"
+            },
+            {
+              "name": "Slate",
+              "price": 0,
+              "color": "#5d6266"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 7,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a rectangular hand-knotted wool rug in a pale driftwood colour with a subtle tone-on-tone ridged pattern, laid flat and seen from slightly above, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Shoal wool rug in driftwood",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "cove-linen-cushion-cover",
+      "name": "Cove Linen Cushion Cover",
+      "description_html": "<p>A stone-washed linen cushion cover with a hidden zip and a soft, lived-in finish from the first day.</p>",
+      "price": 58,
+      "sale_price": null,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "textiles",
+        "gift"
+      ],
+      "attributes": {
+        "width": "20 in",
+        "height": "20 in",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Washed linen",
+        "care": "Machine wash cool; tumble dry low.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Ecru",
+              "price": 0,
+              "color": "#ece4d4"
+            },
+            {
+              "name": "Terracotta",
+              "price": 0,
+              "color": "#b86b4b"
+            },
+            {
+              "name": "Ink",
+              "price": 0,
+              "color": "#2c3340"
+            },
+            {
+              "name": "Olive",
+              "price": 0,
+              "color": "#6f7350"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a square stone-washed linen cushion in a warm terracotta colour, softly creased, propped upright, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Cove linen cushion cover in terracotta",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "fold-lambswool-throw",
+      "name": "Fold Lambswool Throw",
+      "description_html": "<p>A soft lambswool throw with fringed ends, woven on old looms in a mill that has been running for a century.</p>",
+      "price": 140,
+      "sale_price": 112,
+      "categories": [
+        "living-room"
+      ],
+      "tags": [
+        "textiles",
+        "gift",
+        "sale"
+      ],
+      "attributes": {
+        "width": "51 in",
+        "length": "71 in",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Lambswool",
+        "care": "Hand wash cold or dry-clean; dry flat.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Undyed",
+              "price": 0,
+              "color": "#e3dccd"
+            },
+            {
+              "name": "Rust",
+              "price": 0,
+              "color": "#a65a3a"
+            },
+            {
+              "name": "Sea",
+              "price": 0,
+              "color": "#5f7d86"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 30,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a folded lambswool throw blanket with fringed ends in a muted sea blue-grey, neatly folded in thirds, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Fold lambswool throw in sea blue",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "harbor-oak-bed",
+      "name": "Harbor Oak Bed",
+      "description_html": "<p>A calm, low bed in solid oak with a padded headboard to lean back against on slow Sunday mornings.</p><h3>Construction</h3><ul><li>Solid oak frame with a sprung slatted base</li><li>Upholstered headboard in three of our fabrics</li><li>Delivered and assembled by our team</li></ul>",
+      "price": 2100,
+      "sale_price": null,
+      "categories": [
+        "bedroom"
+      ],
+      "tags": [
+        "bed",
+        "made-to-order",
+        "bestseller"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "66 in Queen / 82 in King",
+        "depth": "87 in",
+        "height": "44 in",
+        "lead_time": "6–8 weeks",
+        "delivery": "White glove",
+        "assembly": "Assembled by our team",
+        "material": "Oak",
+        "care": "Wipe the oak with a damp cloth; vacuum the headboard gently.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Queen",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "King",
+              "price": 300,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Headboard",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Linen Flax",
+              "price": 0,
+              "color": "#c2b49a"
+            },
+            {
+              "name": "Boucle Oat",
+              "price": 0,
+              "color": "#d9cfbf"
+            },
+            {
+              "name": "Wool Charcoal",
+              "price": 0,
+              "color": "#4a4946"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 8,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "sill-bedside-table",
+        "dune-ceramic-table-lamp"
+      ],
+      "cross_sells": [
+        {
+          "product": "linen-bedding-set",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Studio product photo of a low solid oak bed frame with a tall padded headboard upholstered in flax-coloured linen, made up with crisp chalk-white linen bedding, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Harbor oak bed with a flax linen headboard",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Lifestyle interior photo: a low solid oak bed with a flax linen headboard against a pale plaster wall, chalk-white linen bedding, a small oak bedside table with a sand-glazed ceramic lamp, soft early light through linen curtains.",
+          "alt": "Harbor bed in a calm bedroom",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "sill-bedside-table",
+      "name": "Sill Bedside Table",
+      "description_html": "<p>A bedside table with one soft-close drawer and an open shelf for the books you are halfway through.</p>",
+      "price": 420,
+      "sale_price": null,
+      "categories": [
+        "bedroom"
+      ],
+      "tags": [
+        "table",
+        "storage"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "20 in",
+        "depth": "16 in",
+        "height": "24 in",
+        "lead_time": "2–3 weeks",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Oak",
+        "care": "Wipe with a damp cloth; re-oil once a year.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural oak",
+              "price": 0,
+              "color": "#c8a77c"
+            },
+            {
+              "name": "Smoked oak",
+              "price": 0,
+              "color": "#6b4f3a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 16,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "dune-ceramic-table-lamp"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a solid natural oak bedside table with one drawer and an open shelf beneath, rounded edges and short legs, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Sill oak bedside table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "linen-duvet-cover",
+      "name": "Linen Duvet Cover",
+      "description_html": "<p>Stone-washed linen that is cool in summer, warm in winter and softer with every wash.</p>",
+      "price": 220,
+      "sale_price": null,
+      "categories": [
+        "bedroom"
+      ],
+      "tags": [
+        "textiles",
+        "bedding"
+      ],
+      "attributes": {
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Stone-washed linen",
+        "care": "Machine wash warm; tumble dry low or line dry.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Queen",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "King",
+              "price": 40,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Chalk",
+              "price": 0,
+              "color": "#efece6"
+            },
+            {
+              "name": "Clay",
+              "price": 0,
+              "color": "#c9a58e"
+            },
+            {
+              "name": "Sea glass",
+              "price": 0,
+              "color": "#b7c7c0"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "linen-pillowcases"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a neatly folded stack of stone-washed linen bedding in soft clay pink, showing the relaxed texture of the linen, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Linen duvet cover in clay",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "linen-pillowcases",
+      "name": "Linen Pillowcases (Pair)",
+      "description_html": "<p>A pair of stone-washed linen pillowcases with an envelope closure, made to match our duvet covers.</p>",
+      "price": 68,
+      "sale_price": null,
+      "categories": [
+        "bedroom"
+      ],
+      "tags": [
+        "textiles",
+        "bedding"
+      ],
+      "attributes": {
+        "width": "20 in",
+        "length": "30 in",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Stone-washed linen",
+        "care": "Machine wash warm; tumble dry low.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Chalk",
+              "price": 0,
+              "color": "#efece6"
+            },
+            {
+              "name": "Clay",
+              "price": 0,
+              "color": "#c9a58e"
+            },
+            {
+              "name": "Sea glass",
+              "price": 0,
+              "color": "#b7c7c0"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 55,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of two stone-washed linen pillowcases in pale sea-glass green, stacked and slightly rumpled, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Linen pillowcases in sea glass",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "linen-bedding-set",
+      "name": "Linen Bedding Set",
+      "description_html": "<p>A duvet cover and two pairs of pillowcases in the same stone-washed linen, together for less than buying them one by one.</p>",
+      "price": 320,
+      "sale_price": null,
+      "categories": [
+        "bedroom"
+      ],
+      "tags": [
+        "textiles",
+        "bedding",
+        "set"
+      ],
+      "attributes": {
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Stone-washed linen",
+        "care": "Machine wash warm; tumble dry low or line dry.",
+        "style": "Coastal"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 20,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "linen-duvet-cover",
+          "quantity": 1
+        },
+        {
+          "product": "linen-pillowcases",
+          "quantity": 2
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a complete set of chalk-white stone-washed linen bedding, a folded duvet cover with two pairs of pillowcases stacked on top, tied with a linen band, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Linen bedding set in chalk",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "keel-oak-dining-table",
+      "name": "Keel Oak Dining Table",
+      "description_html": "<p>A long table with a boat-shaped top and splayed legs, built for big dinners that run late.</p><h3>Construction</h3><ul><li>Solid white oak, joined with traditional mortise and tenon</li><li>Seats six or eight</li><li>Delivered and assembled by our team</li></ul>",
+      "price": 1950,
+      "sale_price": null,
+      "categories": [
+        "dining"
+      ],
+      "tags": [
+        "table",
+        "made-to-order",
+        "bestseller"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "78 in for 6 / 94 in for 8",
+        "depth": "38 in",
+        "height": "30 in",
+        "lead_time": "8–10 weeks",
+        "delivery": "White glove",
+        "assembly": "Assembled by our team",
+        "material": "Oak",
+        "care": "Use coasters for hot dishes; re-oil once a year.",
+        "style": "Modern rustic"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Seats 6",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Seats 8",
+              "price": 450,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural oak",
+              "price": 0,
+              "color": "#c8a77c"
+            },
+            {
+              "name": "Smoked oak",
+              "price": 0,
+              "color": "#6b4f3a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 5,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "rib-dining-chair",
+        "tilde-oak-bench",
+        "buoy-glass-pendant"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a long solid oak dining table with a gently boat-shaped top tapering at both ends and splayed angled legs, natural oiled finish, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Keel oak dining table",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Lifestyle interior photo: a long solid oak dining table with a boat-shaped top in a bright dining room, spindle-back oak chairs, a large clear glass globe pendant above, late-afternoon light, a linen runner and two stoneware jugs.",
+          "alt": "Keel table set for dinner",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "rib-dining-chair",
+      "name": "Rib Dining Chair",
+      "description_html": "<p>A spindle-back dining chair in solid oak with a saddle-shaped seat. Order four or more and each chair is $310.</p>",
+      "price": 340,
+      "sale_price": null,
+      "categories": [
+        "dining"
+      ],
+      "tags": [
+        "chair"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "19 in",
+        "depth": "21 in",
+        "height": "31 in",
+        "seat_height": "18 in",
+        "lead_time": "2–3 weeks",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Oak",
+        "care": "Wipe with a damp cloth; re-oil once a year.",
+        "style": "Mid-century"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural oak",
+              "price": 0,
+              "color": "#c8a77c"
+            },
+            {
+              "name": "Smoked oak",
+              "price": 0,
+              "color": "#6b4f3a"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#24221f"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 48,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 4,
+          "price": 310
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [
+        "keel-oak-dining-table"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a solid oak dining chair with a curved spindle back of thin vertical rods, a sculpted saddle seat and splayed legs, natural finish, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Rib oak dining chair",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "tilde-oak-bench",
+      "name": "Tilde Oak Bench",
+      "description_html": "<p>A long, simple bench for the far side of the table, the hallway or the end of the bed.</p>",
+      "price": 560,
+      "sale_price": null,
+      "categories": [
+        "dining"
+      ],
+      "tags": [
+        "bench"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "60 in",
+        "depth": "14 in",
+        "height": "18 in",
+        "lead_time": "2–3 weeks",
+        "delivery": "Two-person delivery",
+        "assembly": "No assembly needed",
+        "material": "Oak",
+        "care": "Wipe with a damp cloth; re-oil once a year.",
+        "style": "Modern rustic"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Natural oak",
+              "price": 0,
+              "color": "#c8a77c"
+            },
+            {
+              "name": "Smoked oak",
+              "price": 0,
+              "color": "#6b4f3a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 10,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a long, simple solid oak bench with a thick plank seat and splayed legs, natural oiled finish, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Tilde oak bench",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "halo-arc-floor-lamp",
+      "name": "Halo Arc Floor Lamp",
+      "description_html": "<p>An arcing floor lamp that reaches over the sofa to light your book, with a spun metal shade and a weighted marble base.</p><h3>Light</h3><ul><li>E26 bulb, up to 60 W (warm LED recommended)</li><li>Inline dimmer on a cloth cord</li></ul>",
+      "price": 480,
+      "sale_price": null,
+      "categories": [
+        "lighting"
+      ],
+      "tags": [
+        "lamp",
+        "bestseller"
+      ],
+      "attributes": {
+        "designer": "Saltbarrow Studio",
+        "width": "52 in reach",
+        "height": "72 in",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "Simple assembly, 15 minutes",
+        "material": "Brass",
+        "care": "Dust with a soft dry cloth.",
+        "style": "Mid-century"
+      },
+      "options": [
+        {
+          "name": "Finish",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Brass",
+              "price": 0,
+              "color": "#b08d57"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#24221f"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 18,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "dune-ceramic-table-lamp"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of an arc floor lamp with a slim curved brass stem, a domed spun brass shade and a round white marble base, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Halo arc floor lamp in brass",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Lifestyle interior photo: an arc floor lamp with a curved brass stem and domed brass shade glowing warmly over the end of a deep oat boucle sofa at dusk, deep blue twilight in the window.",
+          "alt": "Halo lamp lit at dusk",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "buoy-glass-pendant",
+      "name": "Buoy Glass Pendant",
+      "description_html": "<p>A hand-blown glass globe on a cloth cord, made with a small glass studio up the coast. Every one has its own small bubbles and quirks.</p>",
+      "price": 360,
+      "sale_price": null,
+      "categories": [
+        "lighting"
+      ],
+      "tags": [
+        "pendant"
+      ],
+      "attributes": {
+        "designer": "Saltbarrow Studio",
+        "diameter": "10 in Small / 14 in Large",
+        "lead_time": "2–3 weeks",
+        "delivery": "Parcel",
+        "assembly": "Hardwired by an electrician",
+        "material": "Blown glass",
+        "care": "Wipe with a soft cloth and glass cleaner.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Small",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Large",
+              "price": 120,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Glass",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Clear",
+              "price": 0,
+              "color": "#e6ecec"
+            },
+            {
+              "name": "Amber",
+              "price": 0,
+              "color": "#c98b3a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 22,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a hand-blown clear glass globe pendant light with a brass ceiling cup and cloth cord, hanging, with tiny bubbles in the glass, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Buoy hand-blown glass pendant",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "lantern-rattan-pendant",
+      "name": "Lantern Rattan Pendant",
+      "description_html": "<p>A woven rattan pendant that throws soft, patterned light across the walls in the evening.</p>",
+      "price": 290,
+      "sale_price": 245,
+      "categories": [
+        "lighting"
+      ],
+      "tags": [
+        "pendant",
+        "sale"
+      ],
+      "attributes": {
+        "height": "16 in",
+        "diameter": "20 in",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "Hardwired by an electrician",
+        "material": "Rattan",
+        "care": "Dust with a soft brush.",
+        "style": "Coastal"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 13,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a woven natural rattan pendant lamp shade, wide and rounded like a lantern, hanging from a cloth cord, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Lantern rattan pendant",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "dune-ceramic-table-lamp",
+      "name": "Dune Ceramic Table Lamp",
+      "description_html": "<p>A rounded stoneware lamp base, glazed by hand, with a pleated linen shade.</p>",
+      "price": 220,
+      "sale_price": null,
+      "categories": [
+        "lighting"
+      ],
+      "tags": [
+        "lamp"
+      ],
+      "attributes": {
+        "designer": "Saltbarrow Studio",
+        "height": "18 in",
+        "diameter": "12 in shade",
+        "lead_time": "3–5 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Stoneware",
+        "care": "Dust the shade with a soft brush; wipe the base.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Glaze",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Sand",
+              "price": 0,
+              "color": "#d8c7a8"
+            },
+            {
+              "name": "Sea foam",
+              "price": 0,
+              "color": "#b9cfc6"
+            },
+            {
+              "name": "Ink",
+              "price": 0,
+              "color": "#2c3340"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 26,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a rounded hand-glazed stoneware table lamp base in a speckled sand glaze with a pleated natural linen shade, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Dune ceramic table lamp in sand glaze",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "jetty-teak-lounge-chair",
+      "name": "Jetty Teak Lounge Chair",
+      "description_html": "<p>A low teak lounge chair for the deck or the porch, with quick-dry cushions that can stay out all summer.</p>",
+      "price": 980,
+      "sale_price": null,
+      "categories": [
+        "outdoor"
+      ],
+      "tags": [
+        "outdoor",
+        "chair"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "28 in",
+        "depth": "33 in",
+        "height": "30 in",
+        "seat_height": "15 in",
+        "lead_time": "4–6 weeks",
+        "delivery": "Two-person delivery",
+        "assembly": "No assembly needed",
+        "material": "Teak",
+        "care": "Leave the teak to silver or oil it each spring; store cushions in winter.",
+        "style": "Coastal"
+      },
+      "options": [
+        {
+          "name": "Cushion",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Sand",
+              "price": 0,
+              "color": "#d8c7a8"
+            },
+            {
+              "name": "Navy",
+              "price": 0,
+              "color": "#2f3d55"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 9,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "jetty-teak-dining-table"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a low outdoor lounge chair in solid teak with slatted arms and thick sand-coloured outdoor cushions, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Jetty teak lounge chair with sand cushions",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "jetty-teak-dining-table",
+      "name": "Jetty Teak Dining Table",
+      "description_html": "<p>A slatted teak table for long lunches outside, that weathers to a soft silver grey.</p>",
+      "price": 1480,
+      "sale_price": null,
+      "categories": [
+        "outdoor"
+      ],
+      "tags": [
+        "outdoor",
+        "table"
+      ],
+      "attributes": {
+        "designer": "Tomas Reyna",
+        "width": "71 in",
+        "depth": "35 in",
+        "height": "29.5 in",
+        "lead_time": "4–6 weeks",
+        "delivery": "White glove",
+        "assembly": "Assembled by our team",
+        "material": "Teak",
+        "care": "Leave the teak to silver or oil it each spring.",
+        "style": "Coastal"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 4,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Studio product photo of a rectangular outdoor dining table in solid teak with a slatted top and straight square legs, honey-coloured new teak, three-quarter front view, alone on a seamless warm plaster-white background with a soft floor shadow, centred with generous space around it.",
+          "alt": "Jetty teak dining table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "boucle-oat-sample",
+      "name": "Boucle Oat sample",
+      "description_html": "<p>A 6 × 6 in swatch of our oat boucle, a looped wool blend with a nubbly texture. Order it free to see the colour and feel the texture at home, in your own light.</p>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a 6 × 6 inch square fabric swatch of oat-coloured boucle with a looped nubbly texture and pinked edges, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Boucle Oat sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "linen-flax-sample",
+      "name": "Linen Flax sample",
+      "description_html": "<p>A 6 × 6 in swatch of our heavy flax linen. Order it free to see the colour and feel the texture at home, in your own light.</p>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a 6 × 6 inch square fabric swatch of heavy flax-coloured linen with pinked edges, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Linen Flax sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "wool-charcoal-sample",
+      "name": "Wool Charcoal sample",
+      "description_html": "<p>A 6 × 6 in swatch of our charcoal felted wool. Order it free to see the colour and feel the texture at home, in your own light.</p>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a 6 × 6 inch square fabric swatch of dense charcoal grey felted wool with pinked edges, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Wool Charcoal sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "velvet-moss-sample",
+      "name": "Velvet Moss sample",
+      "description_html": "<p>A 6 × 6 in swatch of our moss cotton velvet. Order it free to see the colour and feel the texture at home, in your own light.</p>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a 6 × 6 inch square fabric swatch of moss-green cotton velvet catching the light, pinked edges, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Velvet Moss sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "natural-oak-sample",
+      "name": "Natural Oak sample",
+      "description_html": "<p>A 4 × 6 in block of white oak in our natural oil finish. Order it free to see the colour and feel the texture at home, in your own light.</p>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a small rectangular block of white oak wood in a natural oiled finish showing the grain, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Natural Oak sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "smoked-oak-sample",
+      "name": "Smoked Oak sample",
+      "description_html": "<p>A 4 × 6 in block of white oak, fumed to a deep smoked brown. Order it free to see the colour and feel the texture at home, in your own light.</p>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a small rectangular block of fumed smoked oak wood, deep warm brown, showing the grain, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Smoked Oak sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "cognac-leather-sample",
+      "name": "Cognac Leather sample",
+      "description_html": "<p>A 6 × 6 in piece of the vegetable-tanned cognac leather we use on the Pelle armchair. See the colour and feel the hide at home before you choose.</p>",
+      "price": 4,
+      "sale_price": null,
+      "categories": [
+        "samples"
+      ],
+      "tags": [
+        "sample"
+      ],
+      "attributes": {
+        "lead_time": "2–3 days",
+        "delivery": "Parcel",
+        "assembly": "No assembly needed",
+        "material": "Leather"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Close-up product photo of a 6 × 6 inch square piece of cognac vegetable-tanned leather with a natural grain and a raw edge, lying flat on a seamless warm plaster-white background, seen from slightly above, soft daylight.",
+          "alt": "Cognac Leather sample",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "Our story",
+      "template": "about",
+      "content_html": "<p>Saltbarrow began in 2014 in an old boat shed at the end of Mill Cove Road, where Mara Ellison, an upholsterer, and Tomas Reyna, a joiner, started building the furniture they could not find: honest pieces in solid wood and real cloth, made to last for decades and to be repaired, not replaced.</p><h2>How we make things</h2><p>Every sofa, chair, bed and table is built to order in our workshop by a team of eleven. We use white oak from managed forests, linen and wool from mills we know by name, and joinery that has worked for centuries. Our lighting is made with a small glass studio up the coast and a ceramicist two towns over.</p><h2>Why it takes a little longer</h2><p>Made to order means no warehouses full of sofas waiting for someone. It means your piece is cut, joined and upholstered for you, usually within six to ten weeks, and delivered by our own team.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Visit the workshop",
+      "template": "contact",
+      "content_html": "<p>Our workshop and showroom share the old boat shed on Mill Cove Road. Come and sit on every sofa, feel every fabric and see how things are made. We are happy to help you plan a room, by visit or by video call.</p>"
+    },
+    {
+      "slug": "samples",
+      "title": "Fabric and finish samples",
+      "template": "samples",
+      "content_html": "<p>Colours look different on a screen. Order up to five samples of our fabrics and wood finishes, free, and see them in your own light before you choose. Fabric swatches are 6 × 6 in; oak blocks are 4 × 6 in. They usually arrive in two or three days.</p>"
+    },
+    {
+      "slug": "inspiration",
+      "title": "Inspiration",
+      "template": "inspiration",
+      "content_html": "<p>A few rooms we have put together, and the pieces in them. Select a piece in any photo to see it.</p>"
+    },
+    {
+      "slug": "delivery-returns",
+      "title": "Delivery and returns",
+      "template": null,
+      "content_html": "<h2>Delivery</h2><p>Small pieces, lighting and textiles ship by parcel, usually within five days. Sofas, beds, dining tables and other large pieces are delivered by our own two-person team: we bring them to the room of your choice, unpack and place them, assemble what needs assembling and take the packaging away. We call to book a time once your piece is ready.</p><h2>Lead times</h2><p>Every product page shows its lead time. Made-to-order pieces usually take six to ten weeks; we will keep you posted as your piece moves through the workshop.</p><h2>Returns</h2><p>You can return anything in its original condition within 30 days of delivery. Sofas and beds come with a 100-night home trial. Made-to-order pieces in a custom fabric are final sale.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "journal",
+    "title": "Journal",
+    "posts": [
+      {
+        "slug": "choosing-a-sofa-that-lasts",
+        "title": "How to choose a sofa that lasts",
+        "date": "2026-10-02",
+        "tags": [
+          "guides",
+          "living room"
+        ],
+        "content_html": "<p>A good sofa should outlive at least two moves. Here is what we look for, and what we build into every Arlo and Wren.</p><h2>Start with the frame</h2><p>Lift one corner. A solid hardwood frame, glued and dowelled, barely flexes. Soft woods and stapled joints creak within a year.</p><h2>Then the seat</h2><p>Sprung seats with feather-wrapped foam keep their shape and stay comfortable; all-foam seats flatten. Sit for five minutes, not five seconds.</p><h2>Choose covers you can take off</h2><p>Zip-off covers can be cleaned, and replaced in ten years when you want a change. Order samples and live with them for a week.</p>",
+        "image": {
+          "prompt": "Close-up interior photo of the corner of a deep oat boucle sofa showing a feather-wrapped seat cushion resting on a solid oak plinth base, soft morning light raking across the boucle texture.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "lighting-a-room-in-layers",
+        "title": "Lighting a room in layers",
+        "date": "2026-10-20",
+        "tags": [
+          "lighting"
+        ],
+        "content_html": "<p>One bright light on the ceiling flattens a room. Three or four softer lights at different heights make it feel warm and deep.</p><h2>Overhead</h2><p>A pendant over the table or in the middle of the room sets the general light. Glass and rattan spread it softly.</p><h2>Eye level</h2><p>Table lamps make pools of light where you sit. Put one on each side of the room, not all in a row.</p><h2>Reading light</h2><p>An arc floor lamp reaches over the sofa so the light falls on your book, not in your eyes. Warm bulbs, around 2700 K, keep evenings calm.</p>",
+        "image": {
+          "prompt": "Interior photo of a living room at dusk lit in layers: a hand-blown glass globe pendant, a brass arc floor lamp over a deep oat boucle sofa and a sand-glazed ceramic table lamp, all glowing warmly, deep blue twilight in the window.",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Living room",
+            "type": "category",
+            "value": "living-room",
+            "items": [
+              {
+                "name": "Arlo Three-Seat Sofa",
+                "type": "product",
+                "value": "arlo-three-seat-sofa",
+                "items": []
+              },
+              {
+                "name": "Linden Lounge Chair",
+                "type": "product",
+                "value": "linden-lounge-chair",
+                "items": []
+              },
+              {
+                "name": "Bowen Oak Coffee Table",
+                "type": "product",
+                "value": "bowen-oak-coffee-table",
+                "items": []
+              },
+              {
+                "name": "Shoal Wool Rug",
+                "type": "product",
+                "value": "shoal-wool-rug",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Bedroom",
+            "type": "category",
+            "value": "bedroom",
+            "items": [
+              {
+                "name": "Harbor Oak Bed",
+                "type": "product",
+                "value": "harbor-oak-bed",
+                "items": []
+              },
+              {
+                "name": "Sill Bedside Table",
+                "type": "product",
+                "value": "sill-bedside-table",
+                "items": []
+              },
+              {
+                "name": "Linen Bedding Set",
+                "type": "product",
+                "value": "linen-bedding-set",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Dining",
+            "type": "category",
+            "value": "dining",
+            "items": [
+              {
+                "name": "Keel Oak Dining Table",
+                "type": "product",
+                "value": "keel-oak-dining-table",
+                "items": []
+              },
+              {
+                "name": "Rib Dining Chair",
+                "type": "product",
+                "value": "rib-dining-chair",
+                "items": []
+              },
+              {
+                "name": "Tilde Oak Bench",
+                "type": "product",
+                "value": "tilde-oak-bench",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Lighting",
+            "type": "category",
+            "value": "lighting",
+            "items": [
+              {
+                "name": "Halo Arc Floor Lamp",
+                "type": "product",
+                "value": "halo-arc-floor-lamp",
+                "items": []
+              },
+              {
+                "name": "Buoy Glass Pendant",
+                "type": "product",
+                "value": "buoy-glass-pendant",
+                "items": []
+              },
+              {
+                "name": "Lantern Rattan Pendant",
+                "type": "product",
+                "value": "lantern-rattan-pendant",
+                "items": []
+              },
+              {
+                "name": "Dune Ceramic Table Lamp",
+                "type": "product",
+                "value": "dune-ceramic-table-lamp",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Outdoor",
+            "type": "category",
+            "value": "outdoor",
+            "items": [
+              {
+                "name": "Jetty Teak Lounge Chair",
+                "type": "product",
+                "value": "jetty-teak-lounge-chair",
+                "items": []
+              },
+              {
+                "name": "Jetty Teak Dining Table",
+                "type": "product",
+                "value": "jetty-teak-dining-table",
+                "items": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "New in",
+        "type": "url",
+        "value": "/products?sort=newest",
+        "items": []
+      },
+      {
+        "name": "Inspiration",
+        "type": "page",
+        "value": "inspiration",
+        "items": []
+      },
+      {
+        "name": "Samples",
+        "type": "page",
+        "value": "samples",
+        "items": []
+      },
+      {
+        "name": "Visit us",
+        "type": "page",
+        "value": "contact",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Living room",
+            "type": "category",
+            "value": "living-room",
+            "items": []
+          },
+          {
+            "name": "Bedroom",
+            "type": "category",
+            "value": "bedroom",
+            "items": []
+          },
+          {
+            "name": "Dining",
+            "type": "category",
+            "value": "dining",
+            "items": []
+          },
+          {
+            "name": "Lighting",
+            "type": "category",
+            "value": "lighting",
+            "items": []
+          },
+          {
+            "name": "Outdoor",
+            "type": "category",
+            "value": "outdoor",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "contact",
+        "items": [
+          {
+            "name": "Delivery and returns",
+            "type": "page",
+            "value": "delivery-returns",
+            "items": []
+          },
+          {
+            "name": "Free samples",
+            "type": "page",
+            "value": "samples",
+            "items": []
+          },
+          {
+            "name": "Visit the workshop",
+            "type": "page",
+            "value": "contact",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "About",
+        "type": "page",
+        "value": "about",
+        "items": [
+          {
+            "name": "Our story",
+            "type": "page",
+            "value": "about",
+            "items": []
+          },
+          {
+            "name": "Journal",
+            "type": "url",
+            "value": "/blogs/journal",
+            "items": []
+          },
+          {
+            "name": "Inspiration",
+            "type": "page",
+            "value": "inspiration",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "size": "1536x1024",
+      "use": "home template, section \"hero\" (image_hero): image",
+      "prompt": "Wide interior photo of a calm coastal living room in soft morning light: a deep low oat boucle three-seat sofa with a slim oak plinth base on the right half of the frame against a limewashed plaster wall, a brass arc floor lamp arching over it, a round oak coffee table, a pale driftwood wool rug, tall window with linen curtains. The left and lower-left third of the frame is calm, uncluttered floor and wall (words sit there).",
+      "alt": "An oat boucle sofa under a brass arc lamp, with a round oak coffee table, in a calm coastal living room"
+    },
+    {
+      "key": "room-living",
+      "size": "1536x1024",
+      "use": "home template, section \"room\" (shop_the_room): image; also home \"inspiration\" (lookbook_grid) items[0] (Living room, tall)",
+      "prompt": "Interior photo of a living room seen straight on at eye level: a deep low three-seat sofa with wide square arms, a slim solid oak plinth base and loose feather-wrapped cushions in oat boucle, against a limewashed plaster wall slightly left of centre; a low round solid oak coffee table with three turned legs in front of it, centre and lower in the frame; on the right, a brass arc floor lamp with a domed shade standing beside the sofa and arching over its right end. Pale wool rug, wide oak floorboards, soft daylight from the left. Each piece fully visible and separate, nothing overlapping.",
+      "alt": "A deep oat boucle sofa, a round oak coffee table and a brass arc lamp against a limewashed wall"
+    },
+    {
+      "key": "room-dining",
+      "size": "1536x1024",
+      "use": "page.inspiration template, section \"room-1\" (shop_the_room): image; also home \"inspiration\" items[2] (Dining)",
+      "prompt": "Interior photo of a dining room seen straight on: a long solid oak dining table with a gently boat-shaped top and splayed legs in the centre of the frame; solid oak spindle-back chairs with saddle seats along the near and far sides, one chair pulled out at the front left; a large hand-blown clear glass globe pendant hanging above the middle of the table on a cloth cord; white plaster walls, a tall window with afternoon light. Each piece fully visible.",
+      "alt": "A long oak dining table and spindle-back chairs under a hand-blown glass globe pendant"
+    },
+    {
+      "key": "room-bedroom",
+      "size": "1536x1024",
+      "use": "page.inspiration template, section \"room-2\" (shop_the_room): image; also home \"inspiration\" items[1] (Bedroom)",
+      "prompt": "Interior photo of a bedroom seen straight on: a low solid oak bed with a tall padded headboard in flax linen and chalk-white linen bedding, centred slightly right; on the left, a small solid oak bedside table with one drawer and an open shelf; on it, a rounded speckled sand-glazed stoneware table lamp with a pleated linen shade, switched on. Pale plaster wall, sheer linen curtains, gentle morning light. Each piece fully visible.",
+      "alt": "A low oak bed with a flax linen headboard, an oak bedside table and a stoneware lamp"
+    },
+    {
+      "key": "craft",
+      "size": "1024x1024",
+      "use": "home template, section \"craft\" (story_split): image; also page.about \"craft\" (story_split): image",
+      "prompt": "Close-up photo in a woodworking workshop: hands (no face visible) fitting a hand-cut mortise and tenon oak joint on a worn workbench, pale wood shavings, chisels and a wooden mallet nearby, warm window light, shallow depth of field.",
+      "alt": "Fitting a hand-cut oak mortise and tenon joint at the workbench, shavings and chisels close by"
+    },
+    {
+      "key": "showroom",
+      "size": "1536x1024",
+      "use": "home template, section \"showroom\" (showroom_cta): image; also page.about \"showroom\" and page.contact \"showroom\": image",
+      "prompt": "Interior photo of a furniture showroom in a converted timber boat shed: high exposed wooden roof beams, whitewashed walls, big open doors with a glimpse of the water, oak tables and linen sofas arranged in small calm room settings, soft daylight, no people.",
+      "alt": "Our showroom in the old boat shed: oak tables and linen sofas under the beams, the water beyond"
+    },
+    {
+      "key": "menu-shop",
+      "size": "1024x1024",
+      "use": "header group, section \"header\" (mega_header): promos[0].image (under the menu item \"Shop\")",
+      "prompt": "Interior detail photo: the end of a deep oat boucle sofa with a terracotta linen cushion and a folded sea-blue lambswool throw, a small round smoked oak side table beside it holding a sand-glazed ceramic lamp, soft afternoon light on a plaster wall.",
+      "alt": "The end of an oat boucle sofa with a terracotta cushion and a sea-blue throw, by a smoked oak side table"
+    }
+  ],
+  "section_content": [
+    {
+      "_check": "over_hero \"yes\" puts the header over the home hero photo, which the home entry below sets (image \"hero\").",
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "header": {
+          "over_hero": "yes",
+          "promos": [
+            {
+              "item": "Shop",
+              "image": {
+                "$image": "menu-shop"
+              },
+              "heading": "The living room edit",
+              "link_label": "Shop the living room",
+              "link_href": "/categories/living-room"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "services": {
+          "items": [
+            {
+              "icon": "ruler",
+              "title": "Free design help",
+              "text": "Plan your room with us",
+              "link_href": "/pages/contact"
+            },
+            {
+              "icon": "leaf",
+              "title": "Free samples",
+              "text": "Fabrics and finishes, in two or three days",
+              "link_href": "/pages/samples"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "_check": "The room pins are 5% steps from room-living's prompt composition: after generating it, check each pin sits on its piece and move it if not.",
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "image": {
+            "$image": "hero"
+          },
+          "heading": "Furniture and light, made by the sea",
+          "text": "Sofas, beds and tables built in our Maine workshop, in oak, linen and wool, and made to last for decades.",
+          "primary_label": "Shop the collection",
+          "primary_href": "/products",
+          "secondary_label": "Shop by room",
+          "secondary_href": "/categories"
+        },
+        "rooms": {
+          "collections": {
+            "from": "collections",
+            "collections": [
+              "living-room",
+              "bedroom",
+              "dining",
+              "lighting",
+              "outdoor"
+            ]
+          }
+        },
+        "new-arrivals": {
+          "products": {
+            "from": "products",
+            "products": [
+              "arlo-corner-sofa",
+              "linden-lounge-chair",
+              "buoy-glass-pendant",
+              "jetty-teak-lounge-chair",
+              "dune-ceramic-table-lamp",
+              "fold-lambswool-throw",
+              "rib-dining-chair",
+              "pelle-leather-armchair"
+            ]
+          }
+        },
+        "room": {
+          "image": {
+            "$image": "room-living"
+          },
+          "link_label": "Shop the living room",
+          "link_href": "/categories/living-room"
+        },
+        "best-sellers": {
+          "products": {
+            "from": "products",
+            "products": [
+              "arlo-three-seat-sofa",
+              "harbor-oak-bed",
+              "keel-oak-dining-table",
+              "halo-arc-floor-lamp"
+            ]
+          }
+        },
+        "craft": {
+          "image": {
+            "$image": "craft"
+          },
+          "eyebrow": "Our workshop",
+          "heading": "Made by hand, by the water",
+          "text": "Every piece is cut, joined and upholstered to order by our team of eleven, in white oak, linen and wool.",
+          "points": [
+            {
+              "icon": "leaf",
+              "title": "Responsibly sourced oak",
+              "text": "From forests we know"
+            },
+            {
+              "icon": "shield",
+              "title": "25-year frame guarantee",
+              "text": "On every sofa, chair and bed"
+            },
+            {
+              "icon": "ruler",
+              "title": "Made to order",
+              "text": "Usually in six to ten weeks"
+            },
+            {
+              "icon": "return",
+              "title": "100-night home trial",
+              "text": "On sofas and beds"
+            }
+          ],
+          "link_label": "Our story",
+          "link_href": "/pages/about"
+        },
+        "inspiration": {
+          "items": [
+            {
+              "image": {
+                "$image": "room-living"
+              },
+              "caption": "Living room",
+              "size": "tall",
+              "link_href": "/categories/living-room"
+            },
+            {
+              "image": {
+                "$image": "room-bedroom"
+              },
+              "caption": "Bedroom",
+              "size": "regular",
+              "link_href": "/categories/bedroom"
+            },
+            {
+              "image": {
+                "$image": "room-dining"
+              },
+              "caption": "Dining",
+              "size": "regular",
+              "link_href": "/categories/dining"
+            },
+            {
+              "image": {
+                "$image": "category/outdoor"
+              },
+              "caption": "Outdoor",
+              "size": "wide",
+              "link_href": "/categories/outdoor"
+            }
+          ],
+          "link_label": "More inspiration",
+          "link_href": "/pages/inspiration"
+        },
+        "showroom": {
+          "image": {
+            "$image": "showroom"
+          },
+          "heading": "Visit the workshop",
+          "address": "118 Mill Cove Road\nBath, ME 04530",
+          "hours": [
+            {
+              "days": "Tue–Sat",
+              "time": "10:00–17:00"
+            },
+            {
+              "days": "Sun",
+              "time": "11:00–16:00"
+            }
+          ],
+          "link_label": "Book a visit",
+          "link_href": "/pages/contact"
+        }
+      },
+      "blocks": {
+        "room": [
+          {
+            "id": "pin-1",
+            "type": "hotspot",
+            "props": {
+              "product": "arlo-three-seat-sofa",
+              "x": "40",
+              "y": "55"
+            }
+          },
+          {
+            "id": "pin-2",
+            "type": "hotspot",
+            "props": {
+              "product": "bowen-oak-coffee-table",
+              "x": "50",
+              "y": "75"
+            }
+          },
+          {
+            "id": "pin-3",
+            "type": "hotspot",
+            "props": {
+              "product": "halo-arc-floor-lamp",
+              "x": "80",
+              "y": "40"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "main": {
+          "samples_note": "Free samples usually arrive in two or three days.",
+          "delivery_returns": "Large pieces are delivered by our own two-person team, placed in the room of your choice and assembled. Small pieces ship by parcel.\n\nReturn anything within 30 days; sofas and beds have a 100-night home trial."
+        },
+        "dimensions": {
+          "note": "Measurements are approximate, taken at the widest point."
+        }
+      }
+    },
+    {
+      "templates": [
+        "collection"
+      ],
+      "sections": {
+        "products": {
+          "promo_position": "3",
+          "promo_image": {
+            "$image": "category/samples"
+          },
+          "promo_heading": "Free fabric and finish samples",
+          "promo_text": "See them in your own light before you choose.",
+          "promo_label": "Order samples",
+          "promo_href": "/pages/samples"
+        }
+      }
+    },
+    {
+      "templates": [
+        "cart"
+      ],
+      "sections": {
+        "delivery": {
+          "text": "Large pieces are delivered by our own two-person team. We call to book a time once your piece is ready.",
+          "link_label": "Delivery and returns",
+          "link_href": "/pages/delivery-returns"
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.about"
+      ],
+      "sections": {
+        "craft": {
+          "image": {
+            "$image": "craft"
+          }
+        },
+        "showroom": {
+          "image": {
+            "$image": "showroom"
+          },
+          "address": "118 Mill Cove Road\nBath, ME 04530",
+          "hours": [
+            {
+              "days": "Tue–Sat",
+              "time": "10:00–17:00"
+            },
+            {
+              "days": "Sun",
+              "time": "11:00–16:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.contact"
+      ],
+      "sections": {
+        "showroom": {
+          "image": {
+            "$image": "showroom"
+          },
+          "address": "118 Mill Cove Road\nBath, ME 04530",
+          "hours": [
+            {
+              "days": "Tue–Sat",
+              "time": "10:00–17:00"
+            },
+            {
+              "days": "Sun",
+              "time": "11:00–16:00"
+            }
+          ],
+          "link_label": "Email us",
+          "link_href": "mailto:hello@saltbarrow.example"
+        }
+      }
+    },
+    {
+      "_check": "The room pins are 5% steps from room-dining's and room-bedroom's prompt compositions: after generating them, check each pin sits on its piece and move it if not.",
+      "templates": [
+        "page.inspiration"
+      ],
+      "sections": {
+        "room-1": {
+          "image": {
+            "$image": "room-dining"
+          },
+          "eyebrow": "The dining room",
+          "heading": "Long dinners, easy chairs"
+        },
+        "room-2": {
+          "image": {
+            "$image": "room-bedroom"
+          }
+        },
+        "lookbook": {
+          "items": [
+            {
+              "image": {
+                "$image": "category/living-room"
+              },
+              "caption": "Living room",
+              "size": "tall",
+              "link_href": "/categories/living-room"
+            },
+            {
+              "image": {
+                "$image": "category/lighting"
+              },
+              "caption": "Lighting",
+              "size": "regular",
+              "link_href": "/categories/lighting"
+            },
+            {
+              "image": {
+                "$image": "showroom"
+              },
+              "caption": "Visit the workshop",
+              "size": "regular",
+              "link_href": "/pages/contact"
+            },
+            {
+              "image": {
+                "$image": "category/outdoor"
+              },
+              "caption": "Outdoor",
+              "size": "wide",
+              "link_href": "/categories/outdoor"
+            }
+          ]
+        },
+        "best-sellers": {
+          "products": {
+            "from": "products",
+            "products": [
+              "arlo-three-seat-sofa",
+              "harbor-oak-bed",
+              "keel-oak-dining-table",
+              "halo-arc-floor-lamp"
+            ]
+          }
+        }
+      },
+      "blocks": {
+        "room-1": [
+          {
+            "id": "pin-1",
+            "type": "hotspot",
+            "props": {
+              "product": "keel-oak-dining-table",
+              "x": "50",
+              "y": "70"
+            }
+          },
+          {
+            "id": "pin-2",
+            "type": "hotspot",
+            "props": {
+              "product": "rib-dining-chair",
+              "x": "20",
+              "y": "75"
+            }
+          },
+          {
+            "id": "pin-3",
+            "type": "hotspot",
+            "props": {
+              "product": "buoy-glass-pendant",
+              "x": "50",
+              "y": "20"
+            }
+          }
+        ],
+        "room-2": [
+          {
+            "id": "pin-1",
+            "type": "hotspot",
+            "props": {
+              "product": "harbor-oak-bed",
+              "x": "60",
+              "y": "65"
+            }
+          },
+          {
+            "id": "pin-2",
+            "type": "hotspot",
+            "props": {
+              "product": "sill-bedside-table",
+              "x": "20",
+              "y": "70"
+            }
+          },
+          {
+            "id": "pin-3",
+            "type": "hotspot",
+            "props": {
+              "product": "dune-ceramic-table-lamp",
+              "x": "20",
+              "y": "45"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "theme_settings_notes": "Section settings are in section_content (templates home, product, collection, cart, page.about, page.contact, page.inspiration; groups header, footer). What has no section field:\n- Content pages: create about, contact, samples, inspiration and delivery-returns with the theme_template given (about, contact, samples, inspiration; delivery-returns uses the plain Page layout) and storefront_ids set. Keep the category slug \"samples\": product_showcase (product template \"main\") and the Samples page's grid read the collection \"samples\" by slug (page.samples needs no change: it reads \"samples\" as a samples list, cards \"samples\": a quick add on each card).\n- Attributes: create every attribute listed as visible (the product page reads Designer, Width, Depth, Height, Seat height, Lead time, Delivery, Assembly and Material by name; dimensions_specs reads the dimension names; Delivery, Material, Style and Designer are filterable for the collection sidebar).\n- After generating room-living, room-dining and room-bedroom: check every shop-the-room pin (home \"room\"; page.inspiration \"room-1\", \"room-2\") sits on its piece and move it if not; positions are 5% steps from the prompts' compositions.\n- Left empty on purpose: home showroom map_href (the address is fictional); product main financing (the demo brand offers none).\n- Bundle \"linen-bedding-set\": its items have Size and Colour options; if the importer needs a variant per bundle item, use Queen / Chalk for the duvet cover and Chalk for the pillowcases.\n- Optional, to show the variant way of ordering samples: none in this catalog (samples are products named after their material, which the product page matches to each piece's swatched option values).\n- If the image pipeline can pass reference images (wave agent images editFrom), generate \"room-living\", \"room-dining\", \"room-bedroom\", \"hero\" and \"menu-shop\" with the pinned products' hero images as references, so the pieces in the rooms match their product photos."
+}

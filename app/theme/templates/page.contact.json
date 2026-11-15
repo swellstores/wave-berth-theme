@@ -1,0 +1,34 @@
+{
+  "title": "Contact page",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": {
+        "page": "current",
+        "width": "narrow"
+      }
+    },
+    {
+      "id": "showroom",
+      "type": "showroom_cta",
+      "props": {
+        "eyebrow": "Showroom",
+        "heading": "Visit the showroom",
+        "text": "See the pieces up close and talk to us about your room.",
+        "show_contact": "show",
+        "layout": "right",
+        "tone": "muted",
+        "hours": [],
+        "link_label": "Book an appointment"
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact_details",
+      "props": {
+        "heading": "Contact us"
+      }
+    }
+  ]
+}

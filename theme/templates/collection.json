@@ -1,0 +1,41 @@
+{
+  "title": "Category",
+  "sections": [
+    {
+      "id": "banner",
+      "type": "collection_banner",
+      "props": {
+        "collection": "current",
+        "layout": "photo",
+        "show_children": "show",
+        "tone": "muted",
+        "show_description": "show",
+        "show_count": "hide"
+      }
+    },
+    {
+      "id": "products",
+      "type": "collection_grid",
+      "props": {
+        "eyebrow": "",
+        "heading": "",
+        "link_label": "",
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 24
+        },
+        "layout": "grid",
+        "columns": "4",
+        "filters_at": "sidebar",
+        "link_href": "/products",
+        "show_count": "show",
+        "show_sort": "show",
+        "show_filters": "show",
+        "show_search": "hide",
+        "promo_position": "none",
+        "tone": "page"
+      }
+    }
+  ]
+}

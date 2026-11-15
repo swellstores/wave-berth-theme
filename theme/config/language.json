@@ -1,0 +1,114 @@
+{
+  "$format": 1,
+  "menu": {
+    "$label": "Header menu",
+    "$notes": {
+      "shop_all": "First link in a menu panel; {name} is the menu item"
+    },
+    "shop_all": "Shop all {name}"
+  },
+  "showcase": {
+    "$label": "Product page",
+    "$notes": {
+      "by": "Designer or maker line above the product name; {name} is filled in",
+      "gallery": "Name of the product's photo list (screen readers)",
+      "zoom": "Link that opens a photo full size (screen readers); {number} is filled in",
+      "details": "Heading of the product's description",
+      "delivery_returns": "Heading of the delivery and returns notes",
+      "jump": "Phone bar button when the product has choices to make"
+    },
+    "by": "By {name}",
+    "gallery": "Product photos",
+    "zoom": "Open photo {number} full size",
+    "details": "Details",
+    "delivery_returns": "Delivery and returns",
+    "jump": "Choose options"
+  },
+  "delivery": {
+    "$label": "Delivery and lead times",
+    "$notes": {
+      "in_stock": "Lead time line for a product in stock",
+      "ships": "Lead time from the product's lead time attribute; {time} is its value",
+      "made_to_order": "Lead time line for a product made to order (backorder)",
+      "white_glove": "Heading of the white-glove delivery note",
+      "assembly": "Assembly line from the product's assembly attribute; {value} is its value"
+    },
+    "in_stock": "In stock",
+    "ships": "Ships in {time}",
+    "made_to_order": "Made to order",
+    "white_glove": "White-glove delivery",
+    "assembly": "Assembly: {value}"
+  },
+  "samples": {
+    "$label": "Material samples",
+    "$notes": {
+      "title": "Heading of the sample ordering box on a product page",
+      "free": "Price of a free sample",
+      "order": "Button that adds a sample to the cart",
+      "order_named": "That button's full name (screen readers); {name} is the material"
+    },
+    "title": "Order a sample",
+    "free": "Free",
+    "order": "Order sample",
+    "order_named": "Order a sample of {name}"
+  },
+  "dimensions": {
+    "$label": "Dimensions and specifications",
+    "$notes": {
+      "title": "Heading of the dimensions table",
+      "specs": "Heading of the specifications table",
+      "drawing": "Description of the dimension drawing when its photo has none (screen readers)",
+      "col_name": "First column of the tables (screen readers)",
+      "col_value": "Second column of the tables (screen readers)"
+    },
+    "title": "Dimensions",
+    "specs": "Specifications",
+    "drawing": "Dimension drawing",
+    "col_name": "Feature",
+    "col_value": "Details"
+  },
+  "visit": {
+    "$label": "Showroom and help",
+    "$notes": {
+      "help": "Line that offers help choosing, on a product page",
+      "call": "Phone link; {phone} is the store's phone number",
+      "email": "Email link",
+      "directions": "Link to a map of the showroom"
+    },
+    "help": "Need help choosing?",
+    "call": "Call {phone}",
+    "email": "Email us",
+    "directions": "Get directions"
+  },
+  "room": {
+    "$label": "Shop the room",
+    "$notes": {
+      "hint": "Line under a room photo with product pins"
+    },
+    "hint": "Select a dot to see each piece."
+  },
+  "service": {
+    "$label": "Service points",
+    "$notes": {
+      "label": "Name of the service points row (screen readers)",
+      "shipping": "Delivery item heading",
+      "ships_to": "Delivery item text for several countries; {count} is filled in",
+      "ships_within": "Delivery item text for one country; {country} is filled in",
+      "returns": "Refund policy item heading",
+      "returns_link": "Refund policy link",
+      "help": "Support item heading",
+      "secure": "Checkout item heading; the store's payment method logos follow it"
+    },
+    "label": "Our services",
+    "shipping": "Delivery",
+    "ships_to": {
+      "one": "We deliver to {count} country",
+      "other": "We deliver to {count} countries"
+    },
+    "ships_within": "We deliver within {country}",
+    "returns": "Returns",
+    "returns_link": "Read our refund policy",
+    "help": "Questions?",
+    "secure": "Secure checkout"
+  }
+}

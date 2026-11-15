@@ -1,0 +1,40 @@
+{
+  "title": "About page",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": {
+        "page": "current",
+        "width": "narrow"
+      }
+    },
+    {
+      "id": "craft",
+      "type": "story_split",
+      "props": {
+        "eyebrow": "How we work",
+        "heading": "Chosen to last",
+        "text": "We look for honest materials, careful making and pieces that get better with use.",
+        "shape": "portrait",
+        "layout": "right",
+        "points": [],
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "showroom",
+      "type": "showroom_cta",
+      "props": {
+        "eyebrow": "Visit us",
+        "heading": "See it in person",
+        "text": "Come and see the pieces up close, or talk to us about your room.",
+        "show_contact": "show",
+        "layout": "left",
+        "tone": "dark",
+        "hours": [],
+        "link_label": "Book an appointment"
+      }
+    }
+  ]
+}

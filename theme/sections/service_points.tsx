@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { SiteInfo, Translate } from 'ui-kit';
+import type { IconName, SiteInfo, Translate } from 'ui-kit';
 import { Container, countryNames, Icon, PaymentIcons, paymentMarks, safeUrl, sectionColours, telHref } from 'ui-kit';
 
 // A quiet row of service points above the footer, built from what the store's settings hold, so every point is true:
@@ -49,7 +49,7 @@ export const styles = `
 
 const ICONS = ['truck', 'return', 'shield', 'clock', 'leaf', 'ruler', 'heart', 'sparkle', 'chat', 'gift'] as const;
 const iconOf = (v: string | undefined) => ICONS.find((x) => x === v) ?? 'shield';
-type Point = { key: string; icon: string; title: string; text: ReactNode };
+type Point = { key: string; icon: IconName; title: string; text: ReactNode };
 
 export default function ServicePoints(p: Props) {
   const { t } = p;

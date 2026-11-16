@@ -1,6 +1,6 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
-  "core": "../../theme-core",
+  "core": "../../wave/theme-core",
   "theme": "../../theme-home",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
@@ -54,7 +54,7 @@
     "theme/sections/product_showcase.tsx": "29216534a12a60a99ccf9aa29d29e8f7310c99a0a20ab90e6cfef350bffce98c",
     "theme/sections/room_tiles.tsx": "06c2bc17ae5461784c6767170c738c7b77959362322e805dbf7a4cbe5e46192b",
     "theme/sections/search_results.tsx": "b53c7decb404536571f528966765c7e123510863cd75f04c53fc8356021b277d",
-    "theme/sections/service_points.tsx": "4e7f7a47cfbe4f2209dd98bbe2b6620995d3b67c4ecd6f1df988abd1386a9b09",
+    "theme/sections/service_points.tsx": "0b585931cde9600710e9bac8c95b994b4c055ffdf68377af01c75d19674499e6",
     "theme/sections/shop_the_room.tsx": "f3075cced304e22fae0abfd2355e0d85b68e2eee0b06737e5285707140fa8c08",
     "theme/sections/showroom_cta.tsx": "9972f36ac0ee4ee467d416e1283b78331fd0faba62c8739cd5c44370cc148240",
     "theme/sections/story_split.tsx": "e9752d00507c3729d4beb28f93c01fac4847b56be42639b011084477747f84d4",

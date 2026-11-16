@@ -3,7 +3,7 @@ import { Container, Icon, Image, sectionColours } from 'ui-kit';
 
 // Shopping by room or by style: the store's categories as large photo tiles (Swell categories: a store keeps rooms such
 // as Living room or Bedroom, and styles such as Mid-century, as categories). Each tile is the category's own photo and
-// name, linking to it; without a photo, a line-drawn room in the store's colours stands in. The categories come from
+// name, linking to it; without a photo, a line-drawn room in the store's colors stands in. The categories come from
 // the store: the top-level ones, the ones the merchant picks, or (on a category page) the page's own subcategories.
 // layout row: one swipeable row (the next tile peeks in, so it reads as more); grid: up to the chosen columns;
 // mosaic: the first tile large beside the others. Phones: row and mosaic swipe, grid is two across.
@@ -25,9 +25,9 @@ export const schema = {
     { id: 'names', type: 'select', label: 'Names', options: ['over', 'below'], default: 'over' },
     { id: 'page_list', type: 'select', label: "The categories page's own list (its heading is the page's)", options: ['no', 'yes'], default: 'no' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

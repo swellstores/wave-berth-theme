@@ -16,8 +16,8 @@ export const schema = {
     { id: 'show_specs', type: 'select', label: 'Specifications', options: ['show', 'hide'], default: 'show' },
     { id: 'note', type: 'text', label: 'Note under the tables (e.g. measurements are approximate)' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

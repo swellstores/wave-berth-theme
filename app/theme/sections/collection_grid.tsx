@@ -6,7 +6,7 @@ import { ActiveFilters, Container, FilterForm, Icon, Image, Pagination, ProductC
 // The store's products as large cards: the page's own list on a category, all-products or search page (with its
 // count, sort, filters and pages, all plain forms and links that work without scripts), or any list elsewhere (new
 // arrivals, best sellers, a product's pairings). Cards show the product's photo (its second photo on hover), name and
-// price, sale and sold-out badges, its material or colour swatches as small dots, and an optional quick add (only for a
+// price, sale and sold-out badges, its material or color swatches as small dots, and an optional quick add (only for a
 // product with nothing to choose; else "Choose options"): the theme's settings, so every grid's cards are alike, except
 // a samples list (cards: samples, the samples page), whose cards always have a quick add and no badges. layout row: one
 // swipeable row for a home page or a product page; grid: rows of cards. Filters sit in a sidebar from 1000 px wide (or
@@ -37,9 +37,9 @@ export const schema = {
     { id: 'promo_label', type: 'text', label: 'Promo tile link label' },
     { id: 'promo_href', type: 'url', label: 'Promo tile link' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

@@ -1,7 +1,7 @@
 import type { Translate } from 'ui-kit';
 import { Container, Icon, Image, sectionColours } from 'ui-kit';
 
-// A photo beside the merchant's words: how the pieces are made, the materials, a trade programme or a design service.
+// A photo beside the merchant's words: how the pieces are made, the materials, a trade program or a design service.
 // Up to four short points with icons (the merchant's own claims, e.g. certified timber or a long warranty) and a link.
 // Without a photo, a line-drawn armchair stands in. On a phone the photo comes first.
 export const schema = {
@@ -26,9 +26,9 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Link label' },
     { id: 'link_href', type: 'url', label: 'Link' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'dark'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

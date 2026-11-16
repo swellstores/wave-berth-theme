@@ -15,9 +15,9 @@ export const schema = {
     { id: 'show_count', type: 'select', label: 'Product count (the product grid shows one too)', options: ['hide', 'show'], default: 'hide' },
     { id: 'show_children', type: 'select', label: 'Subcategory links', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

@@ -30,9 +30,9 @@ export const schema = {
     { id: 'app_block', type: 'text', label: "The bookings app's widget name" },
     { id: 'layout', type: 'select', label: 'Photo side', options: ['right', 'left'], default: 'right' },
     { id: 'tone', type: 'select', label: 'Background', options: ['dark', 'muted', 'page'], default: 'dark' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

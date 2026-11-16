@@ -7,7 +7,7 @@ import {
 
 // A product page for furniture, decor and lighting, all from the store: large photos (each opens full size), the trail,
 // the designer or maker (an attribute), the name, a one-line size (the dimension attributes), the buy box (price,
-// options, with material and colour values as swatch tiles, purchase options, add-ons from the product's cross-sells,
+// options, with material and color values as swatch tiles, purchase options, add-ons from the product's cross-sells,
 // quantity), then what furniture shoppers ask next: when it ships (the product's lead time attribute and its stock
 // state), how it is delivered (white-glove when its delivery attribute says so) and assembled, how to pay over time
 // (only the merchant's own words or an installed payment app's widget; never invented), free or paid material samples

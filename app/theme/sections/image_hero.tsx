@@ -3,10 +3,10 @@ import type { SiteInfo } from 'ui-kit';
 import { Container, Image, sectionColours } from 'ui-kit';
 
 // The opening image: a full-width photo with the merchant's words over it (overlay), or beside it on a plain band
-// (split). Without a photo, a line-drawn room in the store's colours stands in, so a new store looks finished. On a
+// (split). Without a photo, a line-drawn room in the store's colors stands in, so a new store looks finished. On a
 // phone the overlay keeps its photo tall and its words at the bottom over a dark fade; the split puts the photo first.
-// Words over a photo are light whatever the palette (their own text colour when set), because the fade under them is
-// dark: a photo is not a theme colour.
+// Words over a photo are light whatever the palette (their own text color when set), because the fade under them is
+// dark: a photo is not a theme color.
 export const schema = {
   label: 'Image hero',
   icon: 'image',
@@ -25,9 +25,9 @@ export const schema = {
     { id: 'position', type: 'select', label: 'Words (overlay)', options: ['bottom_left', 'center', 'bottom_center'], default: 'bottom_left' },
     { id: 'fade', type: 'select', label: 'Fade under the words (overlay)', options: ['soft', 'strong', 'none'], default: 'soft' },
     { id: 'photo_side', type: 'select', label: 'Photo side (split)', options: ['right', 'left'], default: 'right' },
-    { id: 'background_colour', type: 'color', label: 'Background colour (split)' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Button colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color (split)' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Button color' },
   ],
 } as const;
 
@@ -95,7 +95,7 @@ export const styles = `
 }
 `;
 
-// A line-drawn living room (sofa, framed print, arc lamp), drawn in the theme's outline colour.
+// A line-drawn living room (sofa, framed print, arc lamp), drawn in the theme's outline color.
 function RoomArt() {
   const lines = [
     'M24 252h352', 'M96 238v-50q0-14 14-14h180q14 0 14 14v50', 'M74 238v-36q0-12 12-12h10v48', 'M326 238v-36q0-12-12-12h-10v48',

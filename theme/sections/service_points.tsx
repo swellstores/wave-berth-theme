@@ -5,7 +5,7 @@ import { Container, countryNames, Icon, PaymentIcons, paymentMarks, safeUrl, sec
 // A quiet row of service points above the footer, built from what the store's settings hold, so every point is true:
 // where it delivers (its shipping countries), its refund policy, how to reach it (its support phone and email) and how
 // shoppers can pay (its payment methods, as their brands' logos: ui-kit PaymentIcons, never their names); each only
-// when Swell holds it. Then the merchant's own points (a trial period, a warranty, a trade programme), in their words.
+// when Swell holds it. Then the merchant's own points (a trial period, a warranty, a trade program), in their words.
 // Nothing without any.
 export const schema = {
   label: 'Service points',
@@ -23,9 +23,9 @@ export const schema = {
       default: [],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

@@ -7,7 +7,7 @@
       "fields": [
         { "id": "card_photo_hover", "label": "Show the second photo on hover", "type": "toggle", "default": true },
         {
-          "id": "card_swatches", "label": "Material and colour dots", "type": "toggle", "default": true,
+          "id": "card_swatches", "label": "Material and color dots", "type": "toggle", "default": true,
           "description": "Under the price, from the first option whose values have swatches."
         },
         { "id": "card_badges", "label": "Sale and sold-out badges", "type": "toggle", "default": true },

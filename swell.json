@@ -4,7 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A quiet, image-led theme for furniture, decor and lighting",
-  "full_description": "A quiet, image-led theme for furniture, decor and lighting: shop-the-room photos with product pins, shopping by room and style, material swatches with free sample ordering, dimensions and specifications, delivery lead times and white-glove notes, and an inspiration lookbook.",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {

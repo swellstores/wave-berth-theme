@@ -129,7 +129,7 @@ export default function RoomTiles(p: Props) {
             <li key={c.slug || i}>
               <a className="rt-tile" href={c.url}>
                 <span className="rt-media">
-                  {c.image?.url ? <Image image={c.image} alt="" sizes={layout === 'mosaic' && i === 0 ? '(max-width: 700px) 72vw, 50vw' : '(max-width: 700px) 72vw, 25vw'} /> : <span className="rt-art"><RoomArt n={i} /></span>}
+                  {c.image?.url ? <Image image={c.image} alt="" sizes={layout === 'mosaic' && i === 0 ? '(max-width: 700px) calc(72vw - 35px), 50vw' : '(max-width: 700px) calc(72vw - 35px), (max-width: 1200px) 25vw, 284px'} /> : <span className="rt-art"><RoomArt n={i} /></span>}
                   {over ? (
                     <span className="rt-over" style={{ ...sectionColours(c.image?.url ? { text_colour: '#ffffff' } : {}), background: c.image?.url ? 'linear-gradient(180deg, rgba(18, 16, 14, 0), rgba(18, 16, 14, 0.55))' : undefined }}>
                       <span className="rt-name">{c.name}</span>

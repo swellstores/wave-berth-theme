@@ -257,7 +257,7 @@ export default function ProductShowcase(p: Props) {
                 {shown.map((ph, i) => (
                   <li key={ph.url}>
                     <a className="ps-photo" href={ph.url} target="_blank" rel="noopener" aria-label={t('showcase.zoom', { number: i + 1 }) || undefined}>
-                      <Image image={ph} alt={photoName(ph, i)} sizes={i === 0 || layout === 'stack' ? '(max-width: 900px) 88vw, 58vw' : '(max-width: 900px) 88vw, 29vw'} priority={i === 0} variantImage={i === 0} />
+                      <Image image={ph} alt={photoName(ph, i)} sizes={i === 0 || layout === 'stack' || (i === shown.length - 1 && shown.length % 2 === 0) ? '(max-width: 900px) 88vw, 58vw' : '(max-width: 900px) 44vw, 29vw'} priority={i === 0} variantImage={i === 0} />
                     </a>
                   </li>
                 ))}

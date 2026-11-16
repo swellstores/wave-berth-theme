@@ -168,7 +168,7 @@ export default function CollectionGrid(p: Props) {
     <li key={x.id} className="cg-item">
       <ProductCard
         product={x} labels={cardLabels} level={level} priority={main && i < 4} badges={look.badges} swap={look.swap} swatches={look.swatches ? 5 : 0}
-        sizes={layout === 'row' ? '(max-width: 700px) 46vw, 25vw' : '(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw'}
+        sizes={layout === 'row' ? '(max-width: 700px) calc(46vw - 23px), (max-width: 1200px) 25vw, 302px' : '(max-width: 700px) calc(50vw - 30px), (max-width: 1100px) 33vw, (max-width: 1200px) 25vw, 302px'}
       />
       {look.quick ? <QuickAdd product={x} labels={addLabels} full /> : null}
     </li>

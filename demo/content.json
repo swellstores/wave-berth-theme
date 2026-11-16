@@ -3186,6 +3186,39 @@
           }
         ]
       }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "room": {
+          "eyebrow": "Shop the room",
+          "heading": "Put together, piece by piece"
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.about"
+      ],
+      "sections": {
+        "craft": {
+          "eyebrow": "How we work",
+          "heading": "Chosen to last",
+          "text": "We look for honest materials, careful making and pieces that get better with use."
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.inspiration"
+      ],
+      "sections": {
+        "room-2": {
+          "heading": "A calmer place to rest"
+        }
+      }
     }
   ],
   "theme_settings_notes": "Section settings are in section_content (templates home, product, collection, cart, page.about, page.contact, page.inspiration; groups header, footer). What has no section field:\n- Content pages: create about, contact, samples, inspiration and delivery-returns with the theme_template given (about, contact, samples, inspiration; delivery-returns uses the plain Page layout) and storefront_ids set. Keep the category slug \"samples\": product_showcase (product template \"main\") and the Samples page's grid read the collection \"samples\" by slug (page.samples needs no change: it reads \"samples\" as a samples list, cards \"samples\": a quick add on each card).\n- Attributes: create every attribute listed as visible (the product page reads Designer, Width, Depth, Height, Seat height, Lead time, Delivery, Assembly and Material by name; dimensions_specs reads the dimension names; Delivery, Material, Style and Designer are filterable for the collection sidebar).\n- After generating room-living, room-dining and room-bedroom: check every shop-the-room pin (home \"room\"; page.inspiration \"room-1\", \"room-2\") sits on its piece and move it if not; positions are 5% steps from the prompts' compositions.\n- Left empty on purpose: home showroom map_href (the address is fictional); product main financing (the demo brand offers none).\n- Bundle \"linen-bedding-set\": its items have Size and Colour options; if the importer needs a variant per bundle item, use Queen / Chalk for the duvet cover and Chalk for the pillowcases.\n- Optional, to show the variant way of ordering samples: none in this catalog (samples are products named after their material, which the product page matches to each piece's swatched option values).\n- If the image pipeline can pass reference images (wave agent images editFrom), generate \"room-living\", \"room-dining\", \"room-bedroom\", \"hero\" and \"menu-shop\" with the pinned products' hero images as references, so the pieces in the rooms match their product photos."

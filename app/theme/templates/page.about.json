@@ -13,9 +13,9 @@
       "id": "craft",
       "type": "story_split",
       "props": {
-        "eyebrow": "How we work",
-        "heading": "Chosen to last",
-        "text": "We look for honest materials, careful making and pieces that get better with use.",
+        "eyebrow": "About us",
+        "heading": "How we work",
+        "text": "Learn more about how we choose our pieces.",
         "shape": "portrait",
         "layout": "right",
         "points": [],

@@ -11,8 +11,8 @@ export const schema = {
   label: 'Shop the room',
   icon: 'image',
   fields: [
-    { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'Shop the room' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'Put together, piece by piece' },
+    { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: '' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'Shop the room' },
     { id: 'text', type: 'textarea', label: 'Text', default: 'Select a piece in the photo to see it and add it to your cart.' },
     { id: 'image', type: 'image', label: 'Room photo' },
     { id: 'link_label', type: 'text', label: 'Link label' },

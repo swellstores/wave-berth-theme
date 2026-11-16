@@ -14,7 +14,7 @@
       "type": "shop_the_room",
       "props": {
         "eyebrow": "The living room",
-        "heading": "Soft, low and easy",
+        "heading": "Shop the room",
         "text": "Select a piece in the photo to see it and add it to your cart.",
         "layout": "full",
         "tone": "page"
@@ -51,7 +51,7 @@
       "type": "shop_the_room",
       "props": {
         "eyebrow": "The bedroom",
-        "heading": "A calmer place to rest",
+        "heading": "Shop the room",
         "text": "Select a piece in the photo to see it and add it to your cart.",
         "layout": "photo_right",
         "tone": "muted"

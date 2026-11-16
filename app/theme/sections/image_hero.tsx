@@ -12,8 +12,8 @@ export const schema = {
   icon: 'image',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'Furniture and lighting for rooms you love' },
-    { id: 'text', type: 'textarea', label: 'Text', default: 'Considered pieces for every room in the house.' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'Discover our latest products' },
+    { id: 'text', type: 'textarea', label: 'Text', default: 'Shop furniture, lighting and decor for every room.' },
     { id: 'image', type: 'image', label: 'Photo' },
     { id: 'image_phone', type: 'image', label: 'Photo on phones (optional, a taller crop)' },
     { id: 'primary_label', type: 'text', label: 'Button', default: 'Shop new arrivals' },

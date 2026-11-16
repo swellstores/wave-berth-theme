@@ -5,8 +5,8 @@
       "id": "hero",
       "type": "image_hero",
       "props": {
-        "heading": "Furniture and lighting for rooms you love",
-        "text": "Considered pieces for every room in the house.",
+        "heading": "Discover our latest products",
+        "text": "Shop furniture, lighting and decor for every room.",
         "primary_label": "Shop new arrivals",
         "primary_href": "/products?sort=newest",
         "secondary_label": "Shop by room",
@@ -67,8 +67,8 @@
       "id": "room",
       "type": "shop_the_room",
       "props": {
-        "eyebrow": "Shop the room",
-        "heading": "Put together, piece by piece",
+        "eyebrow": "",
+        "heading": "Shop the room",
         "text": "Select a piece in the photo to see it and add it to your cart.",
         "layout": "photo_left",
         "tone": "muted"
@@ -128,9 +128,9 @@
       "id": "craft",
       "type": "story_split",
       "props": {
-        "eyebrow": "Our craft",
-        "heading": "Made to be lived with",
-        "text": "Every piece is chosen for how it looks, how it feels and how well it lasts.",
+        "eyebrow": "About us",
+        "heading": "Our story",
+        "text": "Learn more about who we are and what we make.",
         "shape": "portrait",
         "layout": "left",
         "points": [],

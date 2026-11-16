@@ -8,9 +8,9 @@ export const schema = {
   label: 'Story with photo',
   icon: 'image',
   fields: [
-    { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'Our craft' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'Made to be lived with' },
-    { id: 'text', type: 'textarea', label: 'Text', default: 'Every piece is chosen for how it looks, how it feels and how well it lasts.' },
+    { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'About us' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'Our story' },
+    { id: 'text', type: 'textarea', label: 'Text', default: 'Learn more about who we are and what we make.' },
     { id: 'image', type: 'image', label: 'Photo' },
     { id: 'shape', type: 'select', label: 'Photo shape', options: ['portrait', 'square', 'landscape'], default: 'portrait' },
     { id: 'layout', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },

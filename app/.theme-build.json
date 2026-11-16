@@ -3,7 +3,9 @@
   "core": "../../theme-core",
   "theme": "../../theme-home",
   "files": {
-    "swell.json": "e821becff8d4c799244202aaddddda666f1dd43ac268a23561beb862646647f9",
+    ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
+    "DESCRIPTION.md": "870fdafa91ec111ceef58d0c916e130c78868a66b3db419214711fa79a85e10d",
+    "swell.json": "2504e8a18411ea2a944d1fc2db815af55cada8e635df3a86bd5f33e2f73a847a",
     "theme/blocks/collection_card.tsx": "ad37d0f7982a46f931a5ea0cd1cb215a4186e41ac147c1dd4e3e099ab72f94f8",
     "theme/blocks/hotspot.tsx": "b6384925cc674f15cc1fb1e4c30edb10e668bcbdc4c84a7633f6fd219f21ba94",
     "theme/blocks/link_column.tsx": "3d3bec86078dcf702fc8368d0ac8f1941217064b09350e060946e2dc6f04e8a8",

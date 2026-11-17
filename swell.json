@@ -2,7 +2,7 @@
   "id": "berth",
   "name": "Berth",
   "type": "theme",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A quiet, image-led theme for furniture, decor and lighting",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",

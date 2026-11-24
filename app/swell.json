@@ -1,40 +1,40 @@
 {
-	"id": "berth",
-	"name": "Berth",
-	"type": "theme",
-	"version": "1.0.5",
-	"description": "A quiet, image-led theme for furniture, decor and lighting",
-	"support_email": "support@swell.is",
-	"documentation_url": "https://developers.swell.is/app-guides/wave",
-	"preview_src": "assets/preview.png",
-	"preview_mobile_src": "assets/preview-mobile.png",
-	"theme": {
-		"storefront": {
-			"app": "wave"
-		},
-		"listing": {
-			"industries": [
-				"home"
-			],
-			"styles": [
-				"minimal",
-				"warm"
-			],
-			"features": [
-				"shop_the_look",
-				"lookbook",
-				"swatches",
-				"samples",
-				"filters",
-				"quick_add",
-				"mega_menu"
-			],
-			"catalog_sizes": [
-				"some",
-				"lots"
-			],
-			"best_for": "Furniture, decor and lighting stores",
-			"demo_url": "https://saltbarrow-demo--eebowysz--preview.swell.store/__demo"
-		}
-	}
+  "id": "berth",
+  "name": "Berth",
+  "type": "theme",
+  "version": "1.0.5",
+  "description": "A quiet, image-led theme for furniture, decor and lighting",
+  "support_email": "support@swell.is",
+  "documentation_url": "https://developers.swell.is/app-guides/wave",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "home"
+      ],
+      "styles": [
+        "minimal",
+        "warm"
+      ],
+      "features": [
+        "shop_the_look",
+        "lookbook",
+        "swatches",
+        "samples",
+        "filters",
+        "quick_add",
+        "mega_menu"
+      ],
+      "catalog_sizes": [
+        "some",
+        "lots"
+      ],
+      "best_for": "Furniture, decor and lighting stores",
+      "demo_url": "https://saltbarrow-demo--eebowysz--preview.swell.store/__demo"
+    }
+  }
 }

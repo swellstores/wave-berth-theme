@@ -7,34 +7,127 @@
       "props": {
         "product": "current",
         "gallery": "grid",
-        "show_quantity": "show",
-        "addons": {
-          "from": "cross_sells",
-          "limit": 2
+        "sticky_bar": "show"
+      },
+      "blocks": [
+        {
+          "id": "product_breadcrumbs",
+          "type": "product_breadcrumbs",
+          "props": {}
         },
-        "pairs": {
-          "from": "up_sells",
-          "limit": 3
+        {
+          "id": "designer_line",
+          "type": "designer_line",
+          "props": {
+            "attribute": "Designer"
+          }
         },
-        "details": [],
-        "sticky_bar": "show",
-        "purchase_default": "one_time",
-        "designer_attribute": "Designer",
-        "dimension_names": "Width, Depth, Height",
-        "lead_time_attribute": "Lead time",
-        "delivery_attribute": "Delivery",
-        "white_glove_word": "white glove",
-        "white_glove_text": "Delivered to the room of your choice, unpacked and placed, with the packaging taken away.",
-        "assembly_attribute": "Assembly",
-        "sample_word": "Sample",
-        "material_names": "Material, Fabric, Finish, Colour, Color",
-        "samples": {
-          "from": "collection",
-          "collection": "samples",
-          "limit": 24
+        {
+          "id": "product_title",
+          "type": "product_title",
+          "props": {}
         },
-        "show_help": "show"
-      }
+        {
+          "id": "size_line",
+          "type": "size_line",
+          "props": {
+            "names": "Width, Depth, Height"
+          }
+        },
+        {
+          "id": "product_rating",
+          "type": "product_rating",
+          "props": {}
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_choice",
+          "type": "purchase_choice",
+          "props": {
+            "first": "one_time"
+          }
+        },
+        {
+          "id": "add_ons",
+          "type": "add_ons",
+          "props": {
+            "products": {
+              "from": "cross_sells",
+              "limit": 2
+            }
+          }
+        },
+        {
+          "id": "product_quantity",
+          "type": "product_quantity",
+          "props": {}
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "pay_over_time",
+          "type": "pay_over_time",
+          "props": {}
+        },
+        {
+          "id": "shipping_facts",
+          "type": "shipping_facts",
+          "props": {
+            "lead_time_attribute": "Lead time",
+            "delivery_attribute": "Delivery",
+            "white_glove_word": "white glove",
+            "white_glove_text": "Delivered to the room of your choice, unpacked and placed, with the packaging taken away.",
+            "assembly_attribute": "Assembly"
+          }
+        },
+        {
+          "id": "material_samples",
+          "type": "material_samples",
+          "props": {
+            "sample_word": "Sample",
+            "material_names": "Material, Fabric, Finish, Colour, Color",
+            "samples": {
+              "from": "collection",
+              "collection": "samples",
+              "limit": 24
+            }
+          }
+        },
+        {
+          "id": "room_pairs",
+          "type": "room_pairs",
+          "props": {
+            "products": {
+              "from": "up_sells",
+              "limit": 3
+            }
+          }
+        },
+        {
+          "id": "help_line",
+          "type": "help_line",
+          "props": {}
+        },
+        {
+          "id": "product_notes",
+          "type": "product_notes",
+          "props": {
+            "details": []
+          }
+        }
+      ]
     },
     {
       "id": "dimensions",

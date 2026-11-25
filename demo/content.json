@@ -2970,8 +2970,127 @@
       ],
       "sections": {
         "main": {
-          "samples_note": "Free samples usually arrive in two or three days.",
-          "delivery_returns": "Large pieces are delivered by our own two-person team, placed in the room of your choice and assembled. Small pieces ship by parcel.\n\nReturn anything within 30 days; sofas and beds have a 100-night home trial."
+          "blocks": [
+            {
+              "id": "product_breadcrumbs",
+              "type": "product_breadcrumbs",
+              "props": {}
+            },
+            {
+              "id": "designer_line",
+              "type": "designer_line",
+              "props": {
+                "attribute": "Designer"
+              }
+            },
+            {
+              "id": "product_title",
+              "type": "product_title",
+              "props": {}
+            },
+            {
+              "id": "size_line",
+              "type": "size_line",
+              "props": {
+                "names": "Width, Depth, Height"
+              }
+            },
+            {
+              "id": "product_rating",
+              "type": "product_rating",
+              "props": {}
+            },
+            {
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
+            },
+            {
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
+            },
+            {
+              "id": "purchase_choice",
+              "type": "purchase_choice",
+              "props": {
+                "first": "one_time"
+              }
+            },
+            {
+              "id": "add_ons",
+              "type": "add_ons",
+              "props": {
+                "products": {
+                  "from": "cross_sells",
+                  "limit": 2
+                }
+              }
+            },
+            {
+              "id": "product_quantity",
+              "type": "product_quantity",
+              "props": {}
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "pay_over_time",
+              "type": "pay_over_time",
+              "props": {}
+            },
+            {
+              "id": "shipping_facts",
+              "type": "shipping_facts",
+              "props": {
+                "lead_time_attribute": "Lead time",
+                "delivery_attribute": "Delivery",
+                "white_glove_word": "white glove",
+                "white_glove_text": "Delivered to the room of your choice, unpacked and placed, with the packaging taken away.",
+                "assembly_attribute": "Assembly"
+              }
+            },
+            {
+              "id": "material_samples",
+              "type": "material_samples",
+              "props": {
+                "sample_word": "Sample",
+                "material_names": "Material, Fabric, Finish, Colour, Color",
+                "samples": {
+                  "from": "collection",
+                  "collection": "samples",
+                  "limit": 24
+                },
+                "note": "Free samples usually arrive in two or three days."
+              }
+            },
+            {
+              "id": "room_pairs",
+              "type": "room_pairs",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "limit": 3
+                }
+              }
+            },
+            {
+              "id": "help_line",
+              "type": "help_line",
+              "props": {}
+            },
+            {
+              "id": "product_notes",
+              "type": "product_notes",
+              "props": {
+                "details": [],
+                "delivery_returns": "Large pieces are delivered by our own two-person team, placed in the room of your choice and assembled. Small pieces ship by parcel.\n\nReturn anything within 30 days; sofas and beds have a 100-night home trial."
+              }
+            }
+          ]
         },
         "dimensions": {
           "note": "Measurements are approximate, taken at the widest point."

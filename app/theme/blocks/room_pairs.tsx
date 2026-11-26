@@ -2,7 +2,7 @@ import type { ProductList, SiteInfo, Translate } from 'ui-kit';
 import { pricesHiddenFor, SellList } from 'ui-kit';
 
 // A product section's block: pieces that complete the room (the product's up-sells by default), each with one-click
-// add.
+// add and a reviews app's stars.
 export const schema = {
   label: 'Completes the room',
   icon: 'grid',
@@ -19,7 +19,7 @@ export default function RoomPairs({ t, site, products }: Props) {
   return (
     <div>
       {t('product.pairs_with') ? <p className="ps-label" style={{ marginBottom: 'var(--uk-space-3)' }}>{t('product.pairs_with')}</p> : null}
-      <SellList list={products} pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
+      <SellList list={products} pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), rating: (average, count) => t('product.rated', { average, count }) }} />
     </div>
   );
 }

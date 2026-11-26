@@ -6,7 +6,8 @@ import { ActiveFilters, Container, FilterForm, Icon, Image, Pagination, ProductC
 // The store's products as large cards: the page's own list on a category, all-products or search page (with its
 // count, sort, filters and pages, all plain forms and links that work without scripts), or any list elsewhere (new
 // arrivals, best sellers, a product's pairings). Cards show the product's photo (its second photo on hover), name and
-// price, sale and sold-out badges, its material or color swatches as small dots, and an optional quick add (only for a
+// price (under it a reviews app's stars and review count, read as Store text product.rated), sale and sold-out
+// badges, its material or color swatches as small dots, and an optional quick add (only for a
 // product with nothing to choose; else "Choose options"): the theme's settings, so every grid's cards are alike, except
 // a samples list (cards: samples, the samples page), whose cards always have a quick add and no badges. layout row: one
 // swipeable row for a home page or a product page; grid: rows of cards. Filters sit in a sidebar from 1000 px wide (or
@@ -153,7 +154,7 @@ export default function CollectionGrid(p: Props) {
     ? (query ? t('search.results', { count: list.total, query }) : searchPage ? '' : t('collection.count', { count: list.total }))
     : '';
   const filterLabels = { apply: t('common.apply'), min: t('filter.min'), max: t('filter.max'), count: t('filter.count_word'), remove: t('filter.remove') };
-  const cardLabels = { was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale') };
+  const cardLabels = { was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale'), rating: (average: number, count: number) => t('product.rated', { average, count }) };
   const addLabels = { add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') };
   const promoAt = p.promo_position && p.promo_position !== 'none' && (p.promo_heading || p.promo_image?.url) ? Number(p.promo_position) : 0;
   const promo = { href: p.promo_href || '/products' };

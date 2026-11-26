@@ -15,7 +15,8 @@ import { Container, Icon, Image, Price, pricesHiddenFor, ProductInfo, QuickAdd, 
 // away. The details column sticks below a sticky header (ui-kit's --uk-header-sticky).
 // The details column is blocks (2026-11-25) the merchant orders, hides and adds to (ui-kit ProductInfo: one product
 // form for the price, options, purchase options, add-ons, quantity and button wherever they sit), by default in the
-// order above. The core blocks take the theme's type here (styles below). The retired fields are what blocks hold now;
+// order above; the designer and size lines join the name in the heading (ProductInfo heading). The core blocks take the
+// theme's type here (styles below). The retired fields are what blocks hold now;
 // a template from before blocks is read with the default blocks.
 export const schema = {
   label: 'Product showcase',
@@ -81,6 +82,22 @@ export const schema = {
       { type: 'room_pairs', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'help_line' }, { type: 'product_notes', props: { details: [] } },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'designer_line', props: { attribute: 'designer_attribute' } },
+      { block: 'size_line', props: { names: 'dimension_names' } },
+      { block: 'purchase_choice', props: { first: 'purchase_default' } },
+      { block: 'add_ons', props: { products: 'addons' } },
+      { block: 'product_quantity', when: { show_quantity: 'hide' }, hide: true },
+      { block: 'pay_over_time', props: { text: 'financing_text', link_label: 'financing_link_label', href: 'financing_href', app: 'financing_app', block: 'financing_block' } },
+      {
+        block: 'shipping_facts',
+        props: { lead_time_attribute: 'lead_time_attribute', in_stock_note: 'in_stock_note', backorder_note: 'backorder_note', delivery_attribute: 'delivery_attribute', white_glove_word: 'white_glove_word', white_glove_text: 'white_glove_text', assembly_attribute: 'assembly_attribute' },
+      },
+      { block: 'material_samples', props: { sample_word: 'sample_word', material_names: 'material_names', samples: 'samples', note: 'samples_note' } },
+      { block: 'room_pairs', props: { products: 'pairs' } },
+      { block: 'help_line', when: { show_help: 'hide' }, hide: true },
+      { block: 'product_notes', props: { delivery_returns: 'delivery_returns', details: 'details' } },
+    ],
   },
 } as const;
 
@@ -104,13 +121,9 @@ export const styles = `
 & .ps-thumbs img{width:100%;height:100%;object-fit:cover}
 & .ps-empty{display:grid;place-items:center;aspect-ratio:4/3;border-radius:var(--uk-radius-image,var(--uk-radius-md));background:var(--uk-color-tile);color:var(--uk-color-text-subtle)}
 & .ps-info{position:sticky;top:calc(var(--uk-header-sticky, 0px) + 19px);scroll-margin-top:110px}
-& .uk-product-info>div:not([data-block]):not(:has(>[data-block]:not(:empty))){display:none}
-& .uk-product-info>div:not([data-block])+[data-block-type="designer_line"]{margin-top:calc(-1 * var(--uk-space-3))}
-& [data-block-type="designer_line"]:not(:empty)+div:not([data-block]){margin-top:calc(-1 * (var(--uk-space-5) + var(--uk-space-2)))}
-& [data-block-type="designer_line"]:empty+div:not([data-block]){margin-top:calc(-1 * (var(--uk-space-5) + var(--uk-space-3)))}
-& .uk-product-info>div:not([data-block])+[data-block-type="size_line"],& [data-block-type="size_line"]+div:not([data-block]){margin-top:calc(-1 * var(--uk-space-5))}
+& .uk-product-head>[data-block-type="designer_line"]:not(:first-child)>.ps-by{margin-top:var(--uk-space-5)}
 & [data-block-type="product_title"] .uk-heading{margin:var(--uk-space-3) 0 0 !important}
-& [data-block-type="product_rating"]>p{gap:8px !important;margin:var(--uk-space-3) 0 0 !important}
+& .uk-product-rating{gap:8px;margin:var(--uk-space-3) 0 0}
 & [data-block-type="product_rating"] .uk-stars{gap:2px;color:var(--uk-color-highlight)}
 & [data-block-type="product_rating"] .uk-stars svg{width:15px;height:15px}
 & [data-block-type="product_rating"] .uk-stars svg[fill="none"]{display:none}
@@ -217,7 +230,7 @@ export default function ProductShowcase(p: Props) {
             ) : null}
           </div>
           <div className="ps-info" id={buyId}>
-            <ProductInfo product={item} primary={own} locale={site?.locale} pricesHidden={pricesHidden} blocks={p.blocks} />
+            <ProductInfo product={item} primary={own} locale={site?.locale} pricesHidden={pricesHidden} blocks={p.blocks} heading={['designer_line', 'size_line']} />
           </div>
         </div>
         {p.sticky_bar !== 'hide' && item.available ? (

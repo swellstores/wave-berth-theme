@@ -122,7 +122,7 @@ export const styles = `
 & .ps-empty{display:grid;place-items:center;aspect-ratio:4/3;border-radius:var(--uk-radius-image,var(--uk-radius-md));background:var(--uk-color-tile);color:var(--uk-color-text-subtle)}
 & .ps-info{position:sticky;top:calc(var(--uk-header-sticky, 0px) + 19px);scroll-margin-top:110px}
 & .uk-product-head>[data-block-type="designer_line"]:not(:first-child)>.ps-by{margin-top:var(--uk-space-5)}
-& [data-block-type="product_title"] .uk-heading{margin:var(--uk-space-3) 0 0 !important}
+& [data-block-type="product_title"] .uk-heading{margin:var(--uk-space-3) 0 0}
 & .uk-product-rating{gap:8px;margin:var(--uk-space-3) 0 0}
 & [data-block-type="product_rating"] .uk-stars{gap:2px;color:var(--uk-color-highlight)}
 & [data-block-type="product_rating"] .uk-stars svg{width:15px;height:15px}

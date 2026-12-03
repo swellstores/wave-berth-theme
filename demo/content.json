@@ -2970,7 +2970,7 @@
       ],
       "sections": {
         "main": {
-          "blocks": [
+          "_blocks": [
             {
               "id": "product_breadcrumbs",
               "type": "product_breadcrumbs",

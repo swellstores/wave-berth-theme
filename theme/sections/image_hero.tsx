@@ -117,6 +117,10 @@ function HeroTitle({ top, children }: { top: boolean; children?: ReactNode }) {
     : <h2 className="uk-heading uk-heading--display" style={{ margin: 0 }}>{children}</h2>;
 }
 
+// The screens the phone photo shows on (the styles' 900 px breakpoint), and the rest
+const PHONE = '(max-width: 900px)';
+const NOT_PHONE = 'not all and (max-width: 900px)';
+
 export default function ImageHero(p: Props) {
   const layout = pick(p.layout, ['overlay', 'split'], 'overlay');
   const height = pick(p.height, ['tall', 'medium', 'short'], 'tall');
@@ -126,9 +130,10 @@ export default function ImageHero(p: Props) {
   const paragraphs = String(p.text ?? '').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
   const img = p.image && p.image.url ? p.image : null;
   const phone = p.image_phone && p.image_phone.url ? p.image_phone : null;
-  const photo = (i: Img, cls: string, sizes: string) => (
+  // media: with a phone photo, each photo's screens (the styles hide the other there), so each screen loads only its own
+  const photo = (i: Img, cls: string, sizes: string, media?: string) => (
     <div className={cls}>
-      <Image image={{ url: i.url, alt: i.alt ?? '', width: i.width, height: i.height, focal: i.focal }} sizes={sizes} priority />
+      <Image image={{ url: i.url, alt: i.alt ?? '', width: i.width, height: i.height, focal: i.focal }} sizes={sizes} media={media} priority />
     </div>
   );
   const words = (light: boolean) => (
@@ -163,8 +168,8 @@ export default function ImageHero(p: Props) {
   return (
     <section className={`ih ih--${height} ih--${position}${phone ? ' ih-has-phone' : ''}`}>
       <div className="ih-frame">
-        {phone ? photo(phone, 'ih-photo ih-photo--phone', '100vw') : null}
-        {img ? photo(img, 'ih-photo ih-photo--wide', '100vw') : <div className="ih-art"><RoomArt /></div>}
+        {phone ? photo(phone, 'ih-photo ih-photo--phone', '100vw', PHONE) : null}
+        {img ? photo(img, 'ih-photo ih-photo--wide', '100vw', phone ? NOT_PHONE : undefined) : <div className="ih-art"><RoomArt /></div>}
         {img || phone ? <div className="ih-fade" style={{ background: shade }} /> : null}
         <div className="ih-copy">
           <Container>{words(!!(img || phone))}</Container>

@@ -15,3 +15,5 @@ Berth is a quiet, image-led theme for furniture, decor and lighting stores, made
 **Built for every shopper.** Menus, room pins and buy buttons work without JavaScript and by keyboard, the default colors meet WCAG AA contrast, and motion stops for shoppers who ask for less. The theme adds no script of its own, and every image has its size, so nothing jumps as the page loads.
 
 **Good to know.** The product page runs on your Swell data: attributes such as Width, Lead time, Delivery and Assembly, colors or photos on option values, and contacts and policies in your settings. Missing data shows nothing. Lead time follows the product, not each variant. Photos open full size in a new tab rather than an in-page zoom. A sample is an ordinary cart line, so limits like "up to five free" need checkout rules or an app. Each showroom is typed in by hand, ratings need a reviews app, and there is no quick view, wishlist, compare, recently viewed or video.
+
+**Free and open source.** Berth costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-berth-theme) under the MIT license.

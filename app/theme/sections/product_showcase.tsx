@@ -23,7 +23,7 @@ export const schema = {
   icon: 'product',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'gallery', type: 'select', label: 'Photos (wide screens)', options: ['grid', 'stack', 'thumbnails'], default: 'grid', fill: true },
+    { id: 'gallery', type: 'select', label: 'Photos', help: 'On wide screens.', options: ['grid', 'stack', 'thumbnails'], default: 'grid', fill: true },
     { id: 'sticky_bar', type: 'select', label: 'Buy bar on phones', options: ['show', 'hide'], default: 'show', fill: true },
     { id: 'show_quantity', type: 'select', label: 'Quantity box', options: ['show', 'hide'], retired: true },
     { id: 'purchase_default', type: 'select', label: 'Purchase option chosen first', options: ['one_time', 'subscribe'], retired: true },

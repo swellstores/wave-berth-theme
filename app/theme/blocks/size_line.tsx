@@ -7,7 +7,7 @@ export const schema = {
   label: 'Size line',
   icon: 'text',
   fields: [
-    { id: 'names', type: 'text', label: 'Attributes in the size line (comma-separated)', default: 'Width, Depth, Height', fill: true },
+    { id: 'names', type: 'text', label: 'Attributes in the size line', help: 'Separate names with commas.', default: 'Width, Depth, Height', fill: true },
   ],
 } as const;
 

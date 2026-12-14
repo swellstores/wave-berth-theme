@@ -10,7 +10,7 @@ export const schema = {
   fields: [
     { id: 'sample_word', type: 'text', label: 'Option value that means a sample', default: 'Sample', fill: true },
     { id: 'material_names', type: 'text', label: 'Options and attributes that name materials', default: 'Material, Fabric, Finish, Colour, Color', fill: true },
-    { id: 'samples', type: 'product_list', label: 'Sample products (named after their material)', max: 24, default: { from: 'collection', collection: 'samples', limit: 24 } },
+    { id: 'samples', type: 'product_list', label: 'Sample products', help: 'Named after their material.', max: 24, default: { from: 'collection', collection: 'samples', limit: 24 } },
     { id: 'note', type: 'text', label: 'Note under the samples' },
   ],
 } as const;

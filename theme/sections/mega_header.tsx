@@ -19,7 +19,7 @@ export const schema = {
   fields: [
     { id: 'menu', type: 'menu', label: 'Menu', default: 'main_menu' },
     { id: 'layout', type: 'select', label: 'Logo', options: ['left', 'center'], default: 'left' },
-    { id: 'over_hero', type: 'select', label: "Over the home page's first section (a full-width photo)", options: ['no', 'yes'], default: 'no' },
+    { id: 'over_hero', type: 'select', label: "Over the home page's first section", help: "The first section should be a full-width photo.", options: ['no', 'yes'], default: 'no' },
     {
       id: 'promos', type: 'list', label: 'Photo tiles in menu panels', max: 8,
       item: [

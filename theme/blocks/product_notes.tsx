@@ -8,9 +8,9 @@ export const schema = {
   label: 'Notes',
   icon: 'list',
   fields: [
-    { id: 'delivery_returns', type: 'textarea', label: 'Delivery and returns notes (every product)' },
+    { id: 'delivery_returns', type: 'textarea', label: 'Delivery and returns notes', help: 'Shown on every product.' },
     {
-      id: 'details', type: 'list', label: 'More notes on every product (put product facts in its description or attributes)', max: 4,
+      id: 'details', type: 'list', label: 'More notes on every product', help: 'Put product facts in the product\'s description or attributes.', max: 4,
       item: [
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'body', type: 'textarea', label: 'Text' },

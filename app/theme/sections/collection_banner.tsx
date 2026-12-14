@@ -12,7 +12,7 @@ export const schema = {
     { id: 'collection', type: 'collection', label: 'Category', default: 'current' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['photo', 'plain'], default: 'photo' },
     { id: 'show_description', type: 'select', label: 'Description', options: ['show', 'hide'], default: 'show' },
-    { id: 'show_count', type: 'select', label: 'Product count (the product grid shows one too)', options: ['hide', 'show'], default: 'hide' },
+    { id: 'show_count', type: 'select', label: 'Product count', help: 'The product grid shows one too.', options: ['hide', 'show'], default: 'hide' },
     { id: 'show_children', type: 'select', label: 'Subcategory links', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page'], default: 'muted' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

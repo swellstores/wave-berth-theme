@@ -6,5 +6,6 @@ Berth is now open source under the MIT license, and adds videos from YouTube, Vi
 - **Faster product lists.** The first row of photos on a category, all-products or search page loads right away, so the page looks complete sooner.
 - **Apps in the account and cart pages.** You can add apps' blocks to the account page and to the cart's summary, where they show right above Checkout.
 - **Added to cart notification.** When an app adds several products to the cart at once, the notification no longer shows an empty photo.
-- **Shorter setting names.** A few section and block settings have shorter names, such as Background color, Email and Phone.
 - **Hide Powered by Swell.** A new Footer setting in the Theme tab hides the "Powered by Swell" link at the bottom of your store.
+- **Shorter setting names.** Settings that had notes in brackets now have short names. The note shows when you point at or tap the ? beside the name, such as "Leave empty to use the store's email."
+- **Service page template.** A content page can choose the Service page template to describe one service, with a Book band and your contact details, address and hours.

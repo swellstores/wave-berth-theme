@@ -8,10 +8,10 @@ export const schema = {
   label: 'Pay over time',
   icon: 'text',
   fields: [
-    { id: 'text', type: 'text', label: 'Your words (shown only when set)' },
+    { id: 'text', type: 'text', label: 'Your words', help: 'Shown only when set.' },
     { id: 'link_label', type: 'text', label: 'Link label' },
     { id: 'href', type: 'url', label: 'Link' },
-    { id: 'app', type: 'text', label: 'Payment app\'s id (its widget)' },
+    { id: 'app', type: 'text', label: 'Payment app\'s id', help: 'Its widget shows here.' },
     { id: 'block', type: 'text', label: 'The app\'s widget name' },
   ],
 } as const;

@@ -9,7 +9,7 @@ export const schema = {
   icon: 'list',
   fields: [
     { id: 'lead_time_attribute', type: 'text', label: 'Lead time attribute', default: 'Lead time', fill: true },
-    { id: 'in_stock_note', type: 'text', label: 'Note for products in stock (e.g. your dispatch time)' },
+    { id: 'in_stock_note', type: 'text', label: 'Note for products in stock', help: 'For example, your dispatch time.' },
     { id: 'backorder_note', type: 'text', label: 'Note for products made to order' },
     { id: 'delivery_attribute', type: 'text', label: 'Delivery attribute', default: 'Delivery', fill: true },
     { id: 'white_glove_word', type: 'text', label: 'Delivery value meaning white glove', default: 'white glove', fill: true },

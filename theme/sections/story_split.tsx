@@ -15,7 +15,7 @@ export const schema = {
     { id: 'shape', type: 'select', label: 'Photo shape', options: ['portrait', 'square', 'landscape'], default: 'portrait' },
     { id: 'layout', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },
     {
-      id: 'points', type: 'list', label: 'Points (your own claims)', max: 4,
+      id: 'points', type: 'list', label: 'Points', help: 'Your own claims.', max: 4,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['leaf', 'shield', 'ruler', 'truck', 'return', 'clock', 'sparkle', 'heart', 'globe', 'check'], default: 'check' },
         { id: 'title', type: 'text', label: 'Title' },

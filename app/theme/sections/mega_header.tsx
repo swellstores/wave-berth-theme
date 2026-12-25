@@ -50,7 +50,7 @@ export const styles = `
 & .mh--over{position:absolute;top:0;left:0;right:0;background:transparent;border-bottom-color:transparent}
 & .mh-row{display:flex;align-items:center;gap:clamp(12px,2.2vw,40px);min-height:76px}
 & .mh-logo{flex:none;display:block;max-width:240px;overflow:hidden;font-family:var(--uk-font-heading);font-size:clamp(22px,5.4vw,30px);line-height:1.1;letter-spacing:.01em;white-space:nowrap;text-overflow:ellipsis;color:var(--uk-color-heading);text-decoration:none}
-& .mh-logo img{display:block;max-width:100%;max-height:56px;object-fit:contain;object-position:left center}
+& .mh-logo img{display:block;max-width:100%;max-height:56px;object-fit:contain;object-position:calc(50% - 50% * var(--uk-dir, 1)) center}
 & .mh-nav{flex:1;min-width:0}
 & .mh-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:clamp(18px,2vw,34px);margin:0;padding:0;list-style:none}
 & .mh-top>a,& .mh-top>span,& .mh-item>summary{display:inline-flex;align-items:center;gap:6px;min-height:76px;font-size:var(--uk-text-sm);font-weight:500;letter-spacing:.01em;color:var(--uk-color-ink);text-decoration:none;cursor:pointer;list-style:none;box-shadow:inset 0 -2px 0 transparent}
@@ -73,19 +73,20 @@ export const styles = `
 & .mh-promo{display:grid;gap:var(--uk-space-3);color:inherit;text-decoration:none}
 & .mh-promo .uk-media{aspect-ratio:1/1}
 & .mh-promo-title{font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);line-height:1.2;color:var(--uk-color-heading)}
-& .mh-tools{display:flex;align-items:center;gap:2px;margin-left:auto}
+& .mh-tools{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
 & .mh-icon{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;color:var(--uk-color-ink);cursor:pointer;list-style:none}
 & .mh-icon:hover{background:color-mix(in srgb,var(--uk-color-ink) 7%,transparent)}
-& .mh-search-form{display:flex;align-items:center;gap:12px;max-width:780px;margin:0 auto;padding:6px 6px 6px 18px;border:1px solid var(--uk-color-line-strong);border-radius:var(--uk-radius-pill);background:var(--uk-color-surface);color:var(--uk-color-text-muted)}
+& .mh-search-form{display:flex;align-items:center;gap:12px;max-width:780px;margin:0 auto;padding:6px;padding-inline-start:18px;border:1px solid var(--uk-color-line-strong);border-radius:var(--uk-radius-pill);background:var(--uk-color-surface);color:var(--uk-color-text-muted)}
 & .mh-search-form input{flex:1;min-width:0;min-height:44px;border:0;background:transparent;font:inherit;font-size:var(--uk-text-lg);color:var(--uk-color-ink)}
 & .mh-search-form input:focus{outline:0}
 & .mh-phone{display:none}
+@media (min-width:1000px){& .mh-lead{display:none}}
 & .mh-drawer{position:absolute;left:0;right:0;top:100%;z-index:5;max-height:calc(100svh - 64px);overflow:auto;padding:var(--uk-space-3) var(--uk-gutter) var(--uk-space-7);background:var(--uk-color-bg);border-top:1px solid var(--uk-color-line);box-shadow:0 30px 40px -30px color-mix(in srgb,var(--uk-color-ink) 30%,transparent)}
 & .mh-drawer>ul{margin:0;padding:0;list-style:none}
 & .mh-drawer>ul>li{border-bottom:1px solid var(--uk-color-line)}
 & .mh-drawer-top,& .mh-acc>summary{display:flex;align-items:center;justify-content:space-between;min-height:60px;font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);color:var(--uk-color-heading);text-decoration:none;cursor:pointer;list-style:none}
-& .mh-acc ul{display:grid;gap:12px;margin:0;padding:0 0 var(--uk-space-5) var(--uk-space-3);list-style:none}
-& .mh-acc ul ul{padding:10px 0 0 var(--uk-space-4)}
+& .mh-acc ul{display:grid;gap:12px;margin:0;padding:0 0 var(--uk-space-5);padding-inline-start:var(--uk-space-3);list-style:none}
+& .mh-acc ul ul{padding:10px 0 0;padding-inline-start:var(--uk-space-4)}
 & .mh-drawer-foot{display:flex;flex-wrap:wrap;gap:var(--uk-space-4);margin-top:var(--uk-space-5)}
 & .mh-drawer-foot a{display:inline-flex;align-items:center;gap:8px;font-size:var(--uk-text-sm);color:var(--uk-color-ink);text-decoration:none}
 & .mh--center .mh-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"lead logo tools" "nav nav nav";column-gap:24px}
@@ -106,7 +107,7 @@ export const styles = `
 & .mh-logo,& .mh--center .mh-logo{flex:1;min-width:0;max-width:none;text-align:center}
 & .mh-logo img,& .mh--center .mh-logo img{margin:0 auto;max-height:44px;object-position:center}
 & .mh-lead{order:-1}
-& .mh-tools{margin-left:0}
+& .mh-tools{margin-inline-start:0}
 & .mh-search-form input{font-size:var(--uk-text-md)}
 & .mh-search-form .uk-button{display:none}
 }
@@ -191,7 +192,9 @@ export default function MegaHeader({ t, site, menu, layout, over_hero, promos = 
     h: logo.width && logo.height ? (width ? Math.round((width * logo.height) / logo.width) : 40) : undefined,
   } : null;
   const group = `${id}-h`;
-  const shopAll = (item: MenuItem) => t('menu.shop_all', { name: item.name });
+  // "Shop all Sofas"; "Shop all" for an item whose name the words already say (Shop)
+  const every = t('menu.shop_all', { name: '' }).trim();
+  const shopAll = (item: MenuItem) => (` ${every} `.toLowerCase().includes(` ${item.name.toLowerCase()} `) ? every : t('menu.shop_all', { name: item.name }));
   return (
     <>
       <header

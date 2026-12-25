@@ -14,7 +14,7 @@ export default function HelpLine({ t, site }: Props) {
     <p className="ps-help">
       <Icon name="chat" size={18} />
       <span>{t('visit.help')}</span>
-      {phone.href ? <a href={phone.href}>{t('visit.call', { phone: phone.text })}</a> : null}
+      {phone.href ? <a href={phone.href}>{t('visit.call', { phone: `\u2068${phone.text}\u2069` })}</a> : null}
       {mail.href && t('visit.email') ? <a href={mail.href}>{t('visit.email')}</a> : null}
     </p>
   );

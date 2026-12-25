@@ -74,7 +74,7 @@ export const styles = `
 & .cg-drawer-body .uk-filters-form>.uk-button{grid-column:1/-1;justify-self:start}
 & .cg-body{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--uk-space-7)}
 & .cg-body--side{grid-template-columns:240px minmax(0,1fr)}
-& .cg-side{position:sticky;top:calc(var(--uk-header-sticky, 0px) + 19px);align-self:start;max-height:calc(100vh - var(--uk-header-sticky, 0px) - 43px);overflow:auto;padding-right:4px}
+& .cg-side{position:sticky;top:calc(var(--uk-header-sticky, 0px) + 19px);align-self:start;max-height:calc(100vh - var(--uk-header-sticky, 0px) - 43px);overflow:auto;padding-inline-end:4px}
 & .cg-side .uk-option{padding-bottom:var(--uk-space-4);border-bottom:1px solid var(--uk-color-line)}
 & .cg-side .uk-option>legend{font-size:var(--uk-text-xs);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--uk-color-text-muted)}
 & .cg-side-title{margin:0 0 var(--uk-space-4);font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);color:var(--uk-color-heading)}
@@ -109,7 +109,7 @@ export const styles = `
 & .cg--main{padding-top:var(--uk-space-5)}
 & .cg-grid,& .cg-body--side .cg-grid,& .cg--3 .cg-grid{--uk-columns:2;column-gap:var(--uk-space-3);row-gap:var(--uk-space-6)}
 & .cg--2 .cg-grid{--uk-columns:1}
-& .cg-row,& .cg--3 .cg-row{grid-auto-columns:46%;gap:var(--uk-space-3);margin-right:calc(-1 * var(--uk-gutter));padding-right:var(--uk-gutter)}
+& .cg-row,& .cg--3 .cg-row{grid-auto-columns:46%;gap:var(--uk-space-3);margin-inline-end:calc(-1 * var(--uk-gutter));padding-inline-end:var(--uk-gutter)}
 & .cg-bar{align-items:flex-end}
 & .cg-tools .uk-field>.uk-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 & .cg-promo{min-height:260px}

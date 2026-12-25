@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import type { SectionContext } from 'ui-kit';
 import { sectionProduct } from 'ui-kit';
 
@@ -21,8 +22,7 @@ export default function SizeLine({ section, names }: Props) {
   const attrs = (item.attributes ?? []).filter((a) => a && Array.isArray(a.values) && a.values.length);
   const size = String(names ?? '').split(',').map(norm).filter(Boolean)
     .map((n) => attrs.find((a) => norm(a.name) === n || norm(a.id) === n))
-    .filter((a): a is (typeof attrs)[number] => !!a)
-    .map((a) => `${a.name} ${a.values.join(', ')}`).join(' · ');
-  if (!size) return null;
-  return <p className="ps-size">{size}</p>;
+    .filter((a): a is (typeof attrs)[number] => !!a);
+  if (!size.length) return null;
+  return <p className="ps-size">{size.map((a, i) => <Fragment key={a.id}>{`${i ? ' · ' : ''}${a.name} `}<bdi>{a.values.join(', ')}</bdi></Fragment>)}</p>;
 }

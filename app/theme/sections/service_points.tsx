@@ -38,12 +38,13 @@ export const styles = `
 & .sp{padding:var(--uk-space-7) 0;border-top:1px solid var(--uk-color-line)}
 & .sp--muted{background:var(--uk-color-muted-bg);border-top:0}
 & .sp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--uk-space-5) var(--uk-space-6);margin:0;padding:0;list-style:none}
-& .sp-item{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 14px;align-items:start;font-size:var(--uk-text-sm)}
+& .sp-item{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 14px;align-items:start;align-content:start;font-size:var(--uk-text-sm)}
 & .sp-item .uk-icon{grid-row:span 2;margin-top:1px;color:var(--uk-color-accent-text,var(--uk-color-accent))}
 & .sp-title{font-weight:600;color:var(--uk-color-heading)}
 & .sp-text{color:var(--uk-color-text-muted)}
 & .sp-text a{color:inherit;text-underline-offset:3px}
 & .sp-text a:hover{color:var(--uk-color-ink)}
+@media (min-width:701px) and (max-width:1071px){& .sp-list:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:700px){& .sp{padding:var(--uk-space-6) 0}& .sp-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--uk-space-5) var(--uk-space-4)}& .sp-item{grid-template-columns:minmax(0,1fr);gap:6px}& .sp-item .uk-icon{grid-row:auto}}
 `;
 
@@ -68,7 +69,7 @@ export default function ServicePoints(p: Props) {
     if ((phone.href || mail.href) && t('service.help')) {
       points.push({
         key: 'help', icon: 'chat', title: t('service.help'),
-        text: <>{phone.href ? <a href={phone.href}>{phone.text}</a> : null}{phone.href && mail.href ? ' · ' : null}{mail.href ? <a href={mail.href}>{mail.text}</a> : null}</>,
+        text: <>{phone.href ? <a href={phone.href}><bdi>{phone.text}</bdi></a> : null}{phone.href && mail.href ? ' · ' : null}{mail.href ? <a href={mail.href}><bdi>{mail.text}</bdi></a> : null}</>,
       });
     }
     // the payment methods as logos, only when one of them has a logo

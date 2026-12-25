@@ -89,7 +89,7 @@ export default function ShowroomCta(p: Props) {
   const button = book.href && p.link_label ? <a className={dark ? 'uk-button uk-button--inverse' : 'uk-button uk-button--primary'} href={book.href}>{p.link_label}</a> : null;
   const facts = p.address || hours.length;
   return (
-    <section className={`sc${dark ? ' uk-tone--accent' : p.tone === 'muted' ? ' sc--muted' : ''}`} style={{ ...sectionColours(p) }}>
+    <section className={`sc${dark ? ' uk-tone--accent' : p.tone === 'muted' ? ' sc--muted' : ''}`} style={{ ...sectionColours(p, dark ? 'accent' : 'page') }}>
       <div className={p.layout === 'left' ? 'sc-grid sc-grid--left' : 'sc-grid'}>
         <div className="sc-words">
           <div>
@@ -111,7 +111,7 @@ export default function ShowroomCta(p: Props) {
           <div className="sc-links">
             {p.app && p.app_block ? <AppEmbed app={p.app.trim()} block={p.app_block.trim()} minHeight={48}>{button}</AppEmbed> : button}
             {map.href && t('visit.directions') ? <a href={map.href}><Icon name="pin" size={18} />{t('visit.directions')}</a> : null}
-            {phone.href ? <a href={phone.href}><Icon name="phone" size={18} />{t('visit.call', { phone: phone.text })}</a> : null}
+            {phone.href ? <a href={phone.href}><Icon name="phone" size={18} />{t('visit.call', { phone: `\u2068${phone.text}\u2069` })}</a> : null}
             {mail.href && t('visit.email') ? <a href={mail.href}><Icon name="mail" size={18} />{t('visit.email')}</a> : null}
           </div>
         </div>

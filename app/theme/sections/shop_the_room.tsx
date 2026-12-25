@@ -56,7 +56,7 @@ export const styles = `
 & .uk-shoppable>[data-block]{position:absolute;inset:0;pointer-events:none}
 & .uk-hotspot{pointer-events:auto}
 & .uk-hotspot-pin{border-radius:50%}
-& .uk-hotspot-card{border-radius:var(--uk-radius-md);text-align:left}
+& .uk-hotspot-card{border-radius:var(--uk-radius-md);text-align:start}
 & .sr-art{display:grid;place-items:end center;aspect-ratio:4/3;padding:12% 8% 0;border-radius:var(--uk-radius-image,var(--uk-radius-md));background-color:var(--uk-color-muted-bg);background-image:radial-gradient(color-mix(in srgb,var(--uk-color-ink) 9%,transparent) .6px,transparent 1px);background-size:5px 5px;color:var(--uk-color-outline)}
 & .sr--muted .sr-art{background-color:var(--uk-color-surface)}
 & .sr-art svg{width:100%;height:auto}

@@ -64,7 +64,7 @@ export const styles = `
 @media (max-width:700px){
 & .lb{padding:var(--uk-section-sm) 0}
 & .lb-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw;gap:var(--uk-space-3)}
-& .lb-row{grid-auto-columns:72%;gap:var(--uk-space-3);margin-right:calc(-1 * var(--uk-gutter));padding-right:var(--uk-gutter)}
+& .lb-row{grid-auto-columns:72%;gap:var(--uk-space-3);margin-inline-end:calc(-1 * var(--uk-gutter));padding-inline-end:var(--uk-gutter)}
 & .lb-cap{padding:var(--uk-space-5) var(--uk-space-3) var(--uk-space-3);font-size:var(--uk-text-lg)}
 }
 `;

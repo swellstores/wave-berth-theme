@@ -36,9 +36,9 @@ export const styles = `
 & .ds-tables{display:grid;gap:var(--uk-space-7)}
 & .ds-grid--solo .ds-tables{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:var(--uk-space-6) clamp(32px,5vw,80px)}
 & .ds-table{width:100%;border-collapse:collapse;font-size:var(--uk-text-sm)}
-& .ds-table caption{margin:0 0 var(--uk-space-3);font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);text-align:left;color:var(--uk-color-heading)}
-& .ds-table th,& .ds-table td{padding:13px 0;border-bottom:1px solid var(--uk-color-line);text-align:left;vertical-align:top}
-& .ds-table th{width:44%;padding-right:var(--uk-space-4);font-weight:400;color:var(--uk-color-text-muted)}
+& .ds-table caption{margin:0 0 var(--uk-space-3);font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);text-align:start;color:var(--uk-color-heading)}
+& .ds-table th,& .ds-table td{padding:13px 0;border-bottom:1px solid var(--uk-color-line);text-align:start;vertical-align:top}
+& .ds-table th{width:44%;padding-inline-end:var(--uk-space-4);font-weight:400;color:var(--uk-color-text-muted)}
 & .ds-table td{font-weight:500;color:var(--uk-color-ink);font-variant-numeric:tabular-nums}
 & .ds-table tr:first-child th,& .ds-table tr:first-child td{border-top:1px solid var(--uk-color-line-strong)}
 & .ds-set{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:var(--uk-text-sm)}
@@ -57,7 +57,7 @@ function Table({ caption, rows, cols }: { caption: string; rows: Attr[]; cols: {
       {caption ? <caption>{caption}</caption> : null}
       <thead className="uk-visually-hidden"><tr><th scope="col">{cols.name}</th><th scope="col">{cols.value}</th></tr></thead>
       <tbody>
-        {rows.map((a) => <tr key={a.id}><th scope="row">{a.name}</th><td>{a.values.join(', ')}</td></tr>)}
+        {rows.map((a) => <tr key={a.id}><th scope="row">{a.name}</th><td><bdi>{a.values.join(', ')}</bdi></td></tr>)}
       </tbody>
     </table>
   );

@@ -88,7 +88,7 @@ export default function StorySplit(p: Props) {
   const points = (p.points ?? []).filter((x) => x && (x.title || x.text));
   if (!p.heading && !paragraphs.length && !p.image?.url && !points.length) return null;
   return (
-    <section className={`ss ss--${shape}${p.tone === 'muted' ? ' ss--muted' : ''}${dark ? ' uk-tone--accent' : ''}`} style={{ ...sectionColours(p) }}>
+    <section className={`ss ss--${shape}${p.tone === 'muted' ? ' ss--muted' : ''}${dark ? ' uk-tone--accent' : ''}`} style={{ ...sectionColours(p, dark ? 'accent' : 'page') }}>
       <Container>
         <div className={p.layout === 'right' ? 'ss-grid ss-grid--right' : 'ss-grid'}>
           <div className="ss-media">

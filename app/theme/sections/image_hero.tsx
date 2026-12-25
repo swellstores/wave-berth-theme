@@ -62,7 +62,7 @@ export const styles = `
 & .ih--center .ih-words,& .ih--bottom_center .ih-words{margin:0 auto}
 & .ih-words .uk-eyebrow{margin-bottom:var(--uk-space-4)}
 & .ih-text{margin:var(--uk-space-4) 0 0;max-width:34em;font-size:var(--uk-text-lg);line-height:1.55}
-& .ih--center .ih-text,& .ih--bottom_center .ih-text{margin-left:auto;margin-right:auto}
+& .ih--center .ih-text,& .ih--bottom_center .ih-text{margin-inline:auto}
 & .ih-actions{display:flex;flex-wrap:wrap;gap:var(--uk-space-3);margin-top:var(--uk-space-6)}
 & .ih--center .ih-actions,& .ih--bottom_center .ih-actions{justify-content:center}
 & .ih-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);min-height:min(80vh,820px);background:var(--uk-color-muted-bg)}

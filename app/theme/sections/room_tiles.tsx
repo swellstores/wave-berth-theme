@@ -63,15 +63,15 @@ export const styles = `
 & .rt-name{font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);line-height:1.15;color:var(--uk-color-heading)}
 & .rt-list--mosaic>li:first-child .rt-name{font-size:var(--uk-heading-md)}
 & .rt-below{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:var(--uk-space-3)}
-& .rt-go{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--uk-color-bg);color:var(--uk-color-ink)}
+& .rt-go{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border:1.5px solid currentColor;border-radius:50%}
 & .rt-tile:focus-visible{outline-offset:4px}
-@media (prefers-reduced-motion:no-preference){& .rt-media img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}& .rt-tile:hover .rt-media img{transform:scale(1.035)}& .rt-go{transition:transform .25s ease}& .rt-tile:hover .rt-go{transform:translateX(3px)}}
+@media (prefers-reduced-motion:no-preference){& .rt-media img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}& .rt-tile:hover .rt-media img{transform:scale(1.035)}& .rt-go{transition:transform .25s ease}& .rt-tile:hover .rt-go{transform:translateX(calc(3px * var(--uk-dir, 1)))}}
 @media (max-width:1100px){& .rt-list--grid{grid-template-columns:repeat(min(var(--rt-cols,4),3),minmax(0,1fr))}& .rt-list--row{grid-auto-columns:calc((100% - 2 * var(--uk-space-4)) / 3.25)}}
 @media (max-width:700px){
 & .rt{padding:var(--uk-section-sm) 0}
 & .rt-list{gap:var(--uk-space-3)}
 & .rt-list--grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-& .rt-list--row,& .rt-list--mosaic{grid-template-columns:none;grid-template-rows:none;grid-auto-flow:column;grid-auto-columns:72%;grid-auto-rows:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(-1 * var(--uk-gutter));padding-right:var(--uk-gutter)}
+& .rt-list--row,& .rt-list--mosaic{grid-template-columns:none;grid-template-rows:none;grid-auto-flow:column;grid-auto-columns:72%;grid-auto-rows:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline-end:calc(-1 * var(--uk-gutter));padding-inline-end:var(--uk-gutter)}
 & .rt-list--mosaic>li:first-child{grid-column:auto;grid-row:auto}
 & .rt-list--mosaic .rt-media{aspect-ratio:4/5;height:auto;min-height:0}
 & .rt-list--row>li,& .rt-list--mosaic>li{scroll-snap-align:start}

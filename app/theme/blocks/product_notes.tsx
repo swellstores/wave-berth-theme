@@ -3,7 +3,7 @@ import { Icon, RichText, safeUrl, sectionProduct } from 'ui-kit';
 
 // A product section's block: folded notes, the product's description (open), delivery and returns (the merchant's
 // words for every product and a link to the store's refund policy), then the merchant's own notes. Nothing without
-// any.
+// any. A note with only a title or only a text is a plain line, as there is nothing to open.
 export const schema = {
   label: 'Notes',
   icon: 'list',
@@ -47,12 +47,15 @@ export default function ProductNotes({ t, site, section, delivery_returns, detai
           </div>
         </details>
       ) : null}
-      {notes.map((d, i) => (
-        <details key={i} className="uk-disclosure">
-          <summary>{d.title}<Icon name="chevron" size={18} /></summary>
-          <div>{String(d.body ?? '').split(/\n\s*\n/).map((x, j) => <p key={j}>{x}</p>)}</div>
-        </details>
-      ))}
+      {notes.map((d, i) => {
+        const body = String(d.body ?? '').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).map((x, j) => <p key={j}>{x}</p>);
+        return d.title && body.length ? (
+          <details key={i} className="uk-disclosure">
+            <summary>{d.title}<Icon name="chevron" size={18} /></summary>
+            <div>{body}</div>
+          </details>
+        ) : <div key={i} className="ps-line">{d.title ? <strong>{d.title}</strong> : body}</div>;
+      })}
     </div>
   );
 }

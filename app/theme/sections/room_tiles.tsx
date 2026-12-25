@@ -6,7 +6,8 @@ import { Container, Icon, Image, sectionColours } from 'ui-kit';
 // name, linking to it; without a photo, a line-drawn room in the store's colors stands in. The categories come from
 // the store: the top-level ones, the ones the merchant picks, or (on a category page) the page's own subcategories.
 // layout row: one swipeable row (the next tile peeks in, so it reads as more); grid: up to the chosen columns;
-// mosaic: the first tile large beside the others. Phones: row and mosaic swipe, grid is two across.
+// mosaic: the first tile large beside the others, and some of the others wider, so any number of tiles fills its rows.
+// Phones: row and mosaic swipe, grid is two across.
 export const schema = {
   label: 'Shop by room or style',
   icon: 'grid',
@@ -21,7 +22,7 @@ export const schema = {
     { id: 'collection', type: 'collection', label: 'Category whose subcategories show', help: 'Used when Show is set to subcategories.' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['row', 'grid', 'mosaic'], default: 'row' },
     { id: 'columns', type: 'select', label: 'Tiles across', help: 'For the grid layout.', options: ['3', '4', '5'], default: '4' },
-    { id: 'shape', type: 'select', label: 'Tile shape', options: ['portrait', 'square', 'landscape'], default: 'portrait' },
+    { id: 'shape', type: 'select', label: 'Tile shape', help: 'For the row and grid layouts.', options: ['portrait', 'square', 'landscape'], default: 'portrait' },
     { id: 'names', type: 'select', label: 'Names', options: ['over', 'below'], default: 'over' },
     { id: 'page_list', type: 'select', label: "The categories page's own list", help: "Its heading is the page's.", options: ['no', 'yes'], default: 'no' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
@@ -49,7 +50,9 @@ export const styles = `
 & .rt-list--row{grid-auto-flow:column;grid-auto-columns:calc((100% - 3 * var(--uk-space-4)) / 4.25);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:var(--uk-space-3)}
 & .rt-list--row>li{scroll-snap-align:start}
 & .rt-list--mosaic{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr}
-& .rt-list--mosaic>li:first-child{grid-column:span 2;grid-row:span 2}
+& .rt-list--mosaic>.rt-big{grid-row:span 2}
+& .rt-list--mosaic>.rt-half{grid-column:span 2}
+& .rt-list--mosaic>.rt-full{grid-column:1/-1}
 & .rt-tile{position:relative;display:block;height:100%;color:inherit;text-decoration:none}
 & .rt-media{position:relative;display:block;overflow:hidden;border-radius:var(--uk-radius-image,var(--uk-radius-md));background:var(--uk-color-tile);aspect-ratio:4/5}
 & .rt--square .rt-media{aspect-ratio:1/1}
@@ -72,7 +75,7 @@ export const styles = `
 & .rt-list{gap:var(--uk-space-3)}
 & .rt-list--grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 & .rt-list--row,& .rt-list--mosaic{grid-template-columns:none;grid-template-rows:none;grid-auto-flow:column;grid-auto-columns:72%;grid-auto-rows:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline-end:calc(-1 * var(--uk-gutter));padding-inline-end:var(--uk-gutter)}
-& .rt-list--mosaic>li:first-child{grid-column:auto;grid-row:auto}
+& .rt-list--mosaic>:is(li,.rt-big,.rt-half,.rt-full){grid-column:auto;grid-row:auto}
 & .rt-list--mosaic .rt-media{aspect-ratio:4/5;height:auto;min-height:0}
 & .rt-list--row>li,& .rt-list--mosaic>li{scroll-snap-align:start}
 & .rt-over{padding:var(--uk-space-5) var(--uk-space-3) var(--uk-space-3)}
@@ -92,6 +95,20 @@ function RoomArt({ n }: { n: number }) {
       {(ROOMS.find((_, i) => i === n % ROOMS.length) ?? []).map((d, i) => <path key={i} d={d} />)}
     </svg>
   );
+}
+
+// How a mosaic of n tiles, four columns wide, fills its rows: the first is two by two, tiles 2 to 5 stand beside it
+// (wider when there are fewer), and the rows below take four, the last one's tiles wider when it has fewer.
+function mosaicTile(i: number, n: number): string {
+  if (i === 0) return n === 1 ? 'rt-big rt-full' : 'rt-big rt-half';
+  if (n === 2) return 'rt-big rt-half';
+  if (n === 3 || (n === 4 && i === 1)) return 'rt-half';
+  const last = (n - 5) % 4;
+  if (n > 5 && i >= n - last) {
+    if (last === 1) return 'rt-full';
+    if (last === 2 || i === n - 1) return 'rt-half';
+  }
+  return '';
 }
 
 const pick = (v: string | undefined, allowed: string[], fallback: string) => (v && allowed.includes(v) ? v : fallback);
@@ -125,11 +142,13 @@ export default function RoomTiles(p: Props) {
         ) : null}
         {!tiles.length ? <p className="rt-intro">{p.t('collection.no_categories')}</p> : null}
         <ul className={`rt-list rt-list--${layout}`} style={{ '--rt-cols': columns }}>
-          {tiles.map((c, i) => (
-            <li key={c.slug || i}>
+          {tiles.map((c, i) => {
+            const cell = layout === 'mosaic' ? mosaicTile(i, tiles.length) : '';
+            return (
+            <li key={c.slug || i} className={cell || undefined}>
               <a className="rt-tile" href={c.url}>
                 <span className="rt-media">
-                  {c.image?.url ? <Image image={c.image} alt="" sizes={layout === 'mosaic' && i === 0 ? '(max-width: 700px) calc(72vw - 35px), 50vw' : '(max-width: 700px) calc(72vw - 35px), (max-width: 1200px) 25vw, 284px'} /> : <span className="rt-art"><RoomArt n={i} /></span>}
+                  {c.image?.url ? <Image image={c.image} alt="" sizes={cell ? `(max-width: 700px) calc(72vw - 35px), ${cell.includes('full') ? '100vw' : '50vw'}` : '(max-width: 700px) calc(72vw - 35px), (max-width: 1200px) 25vw, 284px'} /> : <span className="rt-art"><RoomArt n={i} /></span>}
                   {over ? (
                     <span className="rt-over" style={{ ...sectionColours(c.image?.url ? { text_colour: '#ffffff' } : {}), background: c.image?.url ? 'linear-gradient(180deg, rgba(18, 16, 14, 0), rgba(18, 16, 14, 0.55))' : undefined }}>
                       <span className="rt-name">{c.name}</span>
@@ -145,7 +164,8 @@ export default function RoomTiles(p: Props) {
                 )}
               </a>
             </li>
-          ))}
+            );
+          })}
         </ul>
       </Container>
     </section>

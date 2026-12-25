@@ -5,6 +5,7 @@ import { Container, Image, sectionColours } from 'ui-kit';
 // The opening image: a full-width photo with the merchant's words over it (overlay), or beside it on a plain band
 // (split). Without a photo, a line-drawn room in the store's colors stands in, so a new store looks finished. On a
 // phone the overlay keeps its photo tall and its words at the bottom over a dark fade; the split puts the photo first.
+// Both show the phone photo there, when there is one; a phone photo alone is the photo on every screen.
 // Words over a photo are light whatever the palette (their own text color when set), because the fade under them is
 // dark: a photo is not a theme color.
 export const schema = {
@@ -58,7 +59,7 @@ export const styles = `
 & .ih-copy{position:relative;z-index:1;display:flex;align-items:flex-end;padding:var(--uk-space-9) 0 var(--uk-space-8)}
 & .ih--center .ih-copy{align-items:center;text-align:center}
 & .ih--bottom_center .ih-copy{text-align:center}
-& .ih-words{max-width:640px}
+& .ih-words{max-width:640px;overflow-wrap:anywhere}
 & .ih--center .ih-words,& .ih--bottom_center .ih-words{margin:0 auto}
 & .ih-words .uk-eyebrow{margin-bottom:var(--uk-space-4)}
 & .ih-text{margin:var(--uk-space-4) 0 0;max-width:34em;font-size:var(--uk-text-lg);line-height:1.55}
@@ -128,16 +129,19 @@ export default function ImageHero(p: Props) {
   const fade = pick(p.fade, ['soft', 'strong', 'none'], 'soft');
   const top = p.site?.page.kind === 'home';
   const paragraphs = String(p.text ?? '').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
-  const img = p.image && p.image.url ? p.image : null;
-  const phone = p.image_phone && p.image_phone.url ? p.image_phone : null;
+  const own = p.image && p.image.url ? p.image : null;
+  const small = p.image_phone && p.image_phone.url ? p.image_phone : null;
+  const img = own ?? small;
+  const phone = own ? small : null;
   // media: with a phone photo, each photo's screens (the styles hide the other there), so each screen loads only its own
   const photo = (i: Img, cls: string, sizes: string, media?: string) => (
     <div className={cls}>
       <Image image={{ url: i.url, alt: i.alt ?? '', width: i.width, height: i.height, focal: i.focal }} sizes={sizes} media={media} priority />
     </div>
   );
-  const words = (light: boolean) => (
-    <div className="ih-words" style={{ ...sectionColours(light ? { text_colour: p.text_colour || '#ffffff', accent_colour: p.accent_colour || '#ffffff' } : {}) }}>
+  // light: over a photo; banded: on the split's band, which has the colors already
+  const words = (light: boolean, banded = false) => (
+    <div className="ih-words" style={{ ...sectionColours(banded ? {} : { text_colour: p.text_colour || (light ? '#ffffff' : ''), accent_colour: p.accent_colour || (light ? '#ffffff' : '') }) }}>
       {p.eyebrow ? <p className="uk-eyebrow" style={{ color: light ? 'inherit' : undefined, opacity: light ? 0.86 : undefined }}>{p.eyebrow}</p> : null}
       {p.heading ? <HeroTitle top={top}>{p.heading}</HeroTitle> : null}
       {paragraphs.map((x, i) => <p key={i} className="ih-text">{x}</p>)}
@@ -152,11 +156,12 @@ export default function ImageHero(p: Props) {
   if (layout === 'split') {
     const left = p.photo_side === 'left';
     return (
-      <section className={`ih ih--${height}`} style={{ ...sectionColours({ background_colour: p.background_colour, text_colour: p.text_colour, accent_colour: p.accent_colour }) }}>
+      <section className={`ih ih--${height}${phone ? ' ih-has-phone' : ''}`} style={{ ...sectionColours({ background_colour: p.background_colour, text_colour: p.text_colour, accent_colour: p.accent_colour }) }}>
         <div className={left ? 'ih-split ih-split--left' : 'ih-split'}>
-          <div className="ih-copy">{words(false)}</div>
+          <div className="ih-copy">{words(false, true)}</div>
           <div className="ih-media">
-            {img ? photo(img, 'ih-photo', '(max-width: 900px) 100vw, 56vw') : <div className="ih-art"><RoomArt /></div>}
+            {phone ? photo(phone, 'ih-photo ih-photo--phone', '100vw', PHONE) : null}
+            {img ? photo(img, 'ih-photo ih-photo--wide', '(max-width: 900px) 100vw, 56vw', phone ? NOT_PHONE : undefined) : <div className="ih-art"><RoomArt /></div>}
           </div>
         </div>
       </section>
@@ -170,9 +175,9 @@ export default function ImageHero(p: Props) {
       <div className="ih-frame">
         {phone ? photo(phone, 'ih-photo ih-photo--phone', '100vw', PHONE) : null}
         {img ? photo(img, 'ih-photo ih-photo--wide', '100vw', phone ? NOT_PHONE : undefined) : <div className="ih-art"><RoomArt /></div>}
-        {img || phone ? <div className="ih-fade" style={{ background: shade }} /> : null}
+        {img ? <div className="ih-fade" style={{ background: shade }} /> : null}
         <div className="ih-copy">
-          <Container>{words(!!(img || phone))}</Container>
+          <Container>{words(!!img)}</Container>
         </div>
       </div>
     </section>

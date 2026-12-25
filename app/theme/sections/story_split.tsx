@@ -55,7 +55,7 @@ export const styles = `
 & .uk-tone--accent .ss-text{color:var(--uk-color-on-accent-muted)}
 & .ss-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--uk-space-5);margin:var(--uk-space-7) 0 0;padding:var(--uk-space-6) 0 0;list-style:none;border-top:1px solid var(--uk-color-line)}
 & .uk-tone--accent .ss-points{border-top-color:color-mix(in srgb,var(--uk-color-on-accent) 22%,transparent)}
-& .ss-point{display:grid;gap:6px;font-size:var(--uk-text-sm)}
+& .ss-point{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;overflow-wrap:anywhere;font-size:var(--uk-text-sm)}
 & .ss-point .uk-icon{color:var(--uk-color-accent-text,var(--uk-color-accent))}
 & .uk-tone--accent .ss-point .uk-icon{color:var(--uk-color-on-accent)}
 & .ss-point strong{font-weight:600;color:var(--uk-color-heading)}

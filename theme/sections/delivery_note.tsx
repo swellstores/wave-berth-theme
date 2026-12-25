@@ -21,6 +21,7 @@ type Props = { t: Translate; heading?: string; text?: string; icon?: string; lin
 
 export const styles = `
 & .dn{padding:0 0 var(--uk-section-sm)}
+& .dn--own{padding-top:var(--uk-section-sm)}
 & .dn-box{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px 16px;max-width:760px;padding:var(--uk-space-5);border-radius:var(--uk-radius-md);background:var(--uk-color-muted-bg);font-size:var(--uk-text-sm)}
 & .dn-box .uk-icon{grid-row:span 3;color:var(--uk-color-accent-text,var(--uk-color-accent))}
 & .dn-title{margin:0;font-weight:600;color:var(--uk-color-heading)}
@@ -35,7 +36,7 @@ export default function DeliveryNote(p: Props) {
   if (!p.heading && !paragraphs.length) return null;
   const to = { href: safeUrl(p.link_href || undefined) };
   return (
-    <section className="dn" style={{ ...sectionColours(p) }}>
+    <section className={p.background_colour ? 'dn dn--own' : 'dn'} style={{ ...sectionColours(p) }}>
       <Container>
         <div className="dn-box">
           <Icon name={ICONS.find((x) => x === p.icon) ?? 'truck'} size={22} />

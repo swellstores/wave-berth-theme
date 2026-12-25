@@ -54,9 +54,11 @@ export const styles = `
 & .sc-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--uk-space-5);margin:0;padding:var(--uk-space-5) 0 0;border-top:1px solid var(--uk-color-line)}
 & .uk-tone--accent .sc-facts{border-top-color:color-mix(in srgb,var(--uk-color-on-accent) 22%,transparent)}
 & .sc-facts dt{margin:0 0 6px;font-size:var(--uk-text-xs);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-& .sc-facts dd{margin:0;font-size:var(--uk-text-sm);line-height:1.6;white-space:pre-line}
+& .sc-facts>div{min-width:0}
+& .sc-facts dd{margin:0;overflow-wrap:anywhere;font-size:var(--uk-text-sm);line-height:1.6;white-space:pre-line}
 & .sc-meta{display:block}
 & .sc-links{display:flex;flex-wrap:wrap;align-items:center;gap:var(--uk-space-3) var(--uk-space-5)}
+& .sc-links:empty,& .sc-words>div:empty{display:none}
 & .sc-links a:not(.uk-button){display:inline-flex;align-items:center;gap:8px;font-size:var(--uk-text-sm);font-weight:600;color:inherit;text-underline-offset:4px}
 & .sc-media{position:relative;min-height:360px;background:var(--uk-color-tile)}
 & .sc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

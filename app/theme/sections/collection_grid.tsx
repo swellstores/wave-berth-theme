@@ -13,7 +13,8 @@ import { ActiveFilters, Container, FilterForm, Icon, Image, Pagination, ProductC
 // swipeable row for a home page or a product page; grid: rows of cards. Filters sit in a sidebar from 1000 px wide (or
 // behind a Filter button, at every width, with filters_at: drawer); the sidebar sticks below a sticky header (ui-kit's
 // --uk-header-sticky). On a phone they open from the Filter button above the cards. An optional promo tile (the
-// merchant's photo and words) takes a place among the cards.
+// merchant's photo and words) takes a place among the cards, two wide: where only one place is left in its row, the
+// next card takes that place and the tile starts the next row.
 export const schema = {
   label: 'Product grid',
   icon: 'grid',
@@ -48,7 +49,7 @@ type Props = {
   t: Translate; site?: SiteInfo; eyebrow?: string; heading?: string; link_label?: string; link_href?: string; products?: ProductList | null;
   layout?: string; columns?: string; cards?: string;
   show_count?: string; show_sort?: string; show_filters?: string; filters_at?: string; show_search?: string;
-  promo_position?: string; promo_image?: { url: string; alt?: string; width?: number; height?: number } | null; promo_heading?: string; promo_text?: string; promo_label?: string; promo_href?: string;
+  promo_position?: string; promo_image?: { url: string; alt?: string; width?: number; height?: number; focal?: { x: number; y: number } } | null; promo_heading?: string; promo_text?: string; promo_label?: string; promo_href?: string;
   tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
@@ -80,7 +81,7 @@ export const styles = `
 & .cg-side-title{margin:0 0 var(--uk-space-4);font-family:var(--uk-font-heading);font-size:var(--uk-heading-sm);color:var(--uk-color-heading)}
 & .cg-body--side .cg-drawer,& .cg-body--side .cg-chips{display:none}
 & .cg-chips{margin:calc(-1 * var(--uk-space-3)) 0 var(--uk-space-6)}
-& .cg-grid{--uk-columns:4;column-gap:var(--uk-space-5);row-gap:var(--uk-space-7)}
+& .cg-grid{--uk-columns:4;grid-auto-flow:row dense;column-gap:var(--uk-space-5);row-gap:var(--uk-space-7)}
 & .cg--3 .cg-grid{--uk-columns:3}
 & .cg--2 .cg-grid{--uk-columns:2}
 & .cg-body--side .cg-grid{--uk-columns:3}
@@ -89,15 +90,17 @@ export const styles = `
 & .cg-item>a{flex:1}
 & .cg-item h2,& .cg-item h3{font-weight:500!important;letter-spacing:.005em}
 & .cg-item .uk-price{font-weight:500}
-& .uk-badge--sale{color:var(--uk-color-bg)}
+& .uk-badge--sale{background:var(--uk-color-sale-price,var(--uk-color-sale));color:var(--uk-color-bg)}
 & .uk-card-badges .uk-badge{border-radius:var(--uk-radius-sm);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
 & .cg-row{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3 * var(--uk-space-5)) / 4);gap:var(--uk-space-5);margin:0;padding:0 0 var(--uk-space-3);list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin}
 & .cg--3 .cg-row{grid-auto-columns:calc((100% - 2 * var(--uk-space-5)) / 3)}
+& .cg--2 .cg-row{grid-auto-columns:calc((100% - var(--uk-space-5)) / 2)}
 & .cg-row>li{scroll-snap-align:start}
 & .cg-promo-cell{grid-column:span 2}
 & .cg-promo{position:relative;display:grid;height:100%;min-height:320px;overflow:hidden;border-radius:var(--uk-radius-image,var(--uk-radius-md));background:var(--uk-color-accent-strong);color:var(--uk-color-on-accent);text-decoration:none}
 & .cg-promo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-& .cg-promo-words{position:relative;align-self:end;display:grid;gap:8px;padding:var(--uk-space-6)}
+& .cg-promo-words{position:relative;align-self:end;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:var(--uk-space-6)}
+& .cg-promo-words>span{min-width:0;overflow-wrap:anywhere}
 & .cg-promo-title{font-family:var(--uk-font-heading);font-size:var(--uk-heading-md);line-height:1.1}
 & .cg-empty{margin:var(--uk-space-6) 0 0;color:var(--uk-color-text-muted)}
 & .cg-pages{margin-top:var(--uk-space-8)}
@@ -109,7 +112,8 @@ export const styles = `
 & .cg--main{padding-top:var(--uk-space-5)}
 & .cg-grid,& .cg-body--side .cg-grid,& .cg--3 .cg-grid{--uk-columns:2;column-gap:var(--uk-space-3);row-gap:var(--uk-space-6)}
 & .cg--2 .cg-grid{--uk-columns:1}
-& .cg-row,& .cg--3 .cg-row{grid-auto-columns:46%;gap:var(--uk-space-3);margin-inline-end:calc(-1 * var(--uk-gutter));padding-inline-end:var(--uk-gutter)}
+& .cg-grid>.cg-promo-cell{grid-column:1/-1}
+& .cg-row,& .cg--3 .cg-row,& .cg--2 .cg-row{grid-auto-columns:46%;gap:var(--uk-space-3);margin-inline-end:calc(-1 * var(--uk-gutter));padding-inline-end:var(--uk-gutter)}
 & .cg-bar{align-items:flex-end}
 & .cg-tools .uk-field>.uk-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 & .cg-promo{min-height:260px}
@@ -178,7 +182,7 @@ export default function CollectionGrid(p: Props) {
     cards.splice(promoAt - 1, 0, (
       <li key="promo" className="cg-promo-cell">
         <a className="cg-promo" href={promo.href}>
-          {p.promo_image?.url ? <Image image={{ url: p.promo_image.url, alt: p.promo_image.alt ?? '', width: p.promo_image.width, height: p.promo_image.height }} sizes="(max-width: 700px) 100vw, 50vw" /> : null}
+          {p.promo_image?.url ? <Image image={{ url: p.promo_image.url, alt: p.promo_image.alt ?? '', width: p.promo_image.width, height: p.promo_image.height, focal: p.promo_image.focal }} sizes="(max-width: 700px) 100vw, 50vw" /> : null}
           <span className="cg-promo-words" style={{ ...sectionColours(p.promo_image?.url ? { text_colour: '#ffffff' } : {}), background: p.promo_image?.url ? 'linear-gradient(180deg, rgba(18, 16, 14, 0), rgba(18, 16, 14, 0.6))' : undefined }}>
             {p.promo_heading ? <span className="cg-promo-title">{p.promo_heading}</span> : null}
             {p.promo_text ? <span>{p.promo_text}</span> : null}

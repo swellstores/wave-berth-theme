@@ -37,7 +37,7 @@ export const schema = {
   ],
 } as const;
 
-type Promo = { item?: string; image?: { url: string; alt?: string; width?: number; height?: number } | null; heading?: string; link_label?: string; link_href?: string };
+type Promo = { item?: string; image?: { url: string; alt?: string; width?: number; height?: number; focal?: { x: number; y: number } } | null; heading?: string; link_label?: string; link_href?: string };
 type Props = {
   t: Translate; site?: SiteInfo; menu?: MenuData | null; layout?: string; over_hero?: string; promos?: Promo[];
   background_colour?: string; text_colour?: string; accent_colour?: string;
@@ -141,7 +141,7 @@ function Panel({ item, promo, all }: { item: MenuItem; promo: Promo | null; all:
       </div>
       {promo ? (
         <a className="mh-promo" href={tile.href ?? own.href ?? '/products'}>
-          {promo.image?.url ? <span className="uk-media"><Image image={{ url: promo.image.url, alt: promo.image.alt ?? '', width: promo.image.width, height: promo.image.height }} sizes="300px" /></span> : null}
+          {promo.image?.url ? <span className="uk-media"><Image image={{ url: promo.image.url, alt: promo.image.alt ?? '', width: promo.image.width, height: promo.image.height, focal: promo.image.focal }} sizes="300px" /></span> : null}
           {promo.heading ? <span className="mh-promo-title">{promo.heading}</span> : null}
           {promo.link_label ? <span className="uk-link" style={{ justifySelf: 'start' }}>{promo.link_label}</span> : null}
         </a>

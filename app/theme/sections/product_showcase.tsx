@@ -104,6 +104,10 @@ export const schema = {
 type Props = { blocks?: ReactElement[]; t: Translate; site?: SiteInfo; product?: ProductData | null; gallery?: string; sticky_bar?: string };
 
 export const styles = `
+& .no-item{padding:var(--uk-section-sm) 0}
+& .no-item:not(:has([data-block]>*)){display:none}
+& .no-item [data-block]:empty{display:none}
+& .no-item .uk-container>div{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--uk-space-4);max-width:640px}
 & .ps{padding:var(--uk-space-6) 0 var(--uk-space-8)}
 & .ps-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr);gap:clamp(32px,5vw,80px);align-items:start}
 & .ps-gallery{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--uk-space-3);margin:0;padding:0;list-style:none}
@@ -115,6 +119,7 @@ export const styles = `
 & .ps-gallery--stack .ps-photo{aspect-ratio:auto}
 & .ps-photo img{width:100%;height:100%;object-fit:cover}
 & .ps-gallery--stack .ps-photo img{height:auto}
+@media (min-width:901px){& .ps-gallery--thumbnails>li:not(:first-child){display:none}}
 & .ps-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:var(--uk-space-2);margin:var(--uk-space-3) 0 0;padding:0;list-style:none}
 & .ps-thumbs a{display:block;overflow:hidden;aspect-ratio:1/1;border-radius:var(--uk-radius-sm);background:var(--uk-color-tile);box-shadow:inset 0 0 0 1px var(--uk-color-line)}
 & .ps-thumbs a[aria-current]{box-shadow:0 0 0 2px var(--uk-color-ink)}
@@ -156,12 +161,18 @@ export const styles = `
 & .ps-notes{border-top:1px solid var(--uk-color-line)}
 & .ps-notes .uk-disclosure>summary{min-height:56px;padding:0}
 & .ps-notes .uk-disclosure>div{margin:0 0 var(--uk-space-5);font-size:var(--uk-text-sm);color:var(--uk-color-text-muted)}
+& .ps-notes .uk-disclosure>summary{overflow-wrap:anywhere}
+& .ps-line{padding:var(--uk-space-4) 0;border-bottom:1px solid var(--uk-color-line);font-size:var(--uk-text-sm);color:var(--uk-color-text-muted);overflow-wrap:anywhere}
+& .ps-line strong{font-size:var(--uk-text-md);font-weight:600;color:var(--uk-color-ink)}
+& .ps-line p{margin:0}
+& .ps-line p+p{margin-top:var(--uk-space-3)}
 & .ps-bar{display:none}
 @media (max-width:900px){
 & .ps{padding-top:0}
 & .ps-grid{grid-template-columns:minmax(0,1fr);gap:var(--uk-space-5)}
 & .ps-media{margin:0 calc(-1 * var(--uk-gutter))}
 & .ps-gallery,& .ps-gallery--stack{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:88%;gap:var(--uk-space-2);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--uk-gutter);scroll-padding:0 var(--uk-gutter);scrollbar-width:none}
+& .ps-gallery--one{grid-auto-columns:100%}
 & .ps-gallery>li{scroll-snap-align:start}
 & .ps-gallery>li:first-child,& .ps-gallery>li:last-child:nth-child(even){grid-column:auto}
 & .ps-gallery>li:last-child:nth-child(even) .ps-photo{aspect-ratio:1/1}
@@ -187,14 +198,16 @@ export default function ProductShowcase(p: Props) {
   const { t } = p;
   const uid = useId();
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the merchant's text blocks alone
+  // no product (none chosen, or a deleted one): the blocks that need none, within the page's width
+  if (!item) return p.blocks ? <section className="no-item"><Container><div>{p.blocks}</div></Container></section> : null;
   const site = p.site;
   const own = site?.page.kind === 'product' && item.url === site.page.path;
   // photos: the selected variant's photo first, then the product's others
   const main = item.selected?.image ?? item.image;
   const photos = [main, ...(item.images ?? []).filter((ph) => ph && ph.url !== main?.url)].filter((ph): ph is NonNullable<typeof main> => !!ph && typeof ph.url === 'string');
   const layout = p.gallery === 'stack' ? 'stack' : p.gallery === 'thumbnails' ? 'thumbnails' : 'grid';
-  const shown = layout === 'thumbnails' ? photos.slice(0, 1) : photos;
+  // every photo is in the list: on phones each layout is one swipe row, and thumbnails hide all but the first on wide screens
+  const shown = photos;
   const photoName = (ph: { alt?: string }, i: number) => (ph.alt && ph.alt !== item.name ? ph.alt : t('product.photo', { number: i + 1 }) || `${item.name} ${i + 1}`);
 
   const price = item.selected ? item.selected.price : item.price;
@@ -207,7 +220,7 @@ export default function ProductShowcase(p: Props) {
         <div className="ps-grid">
           <div className="ps-media">
             {shown.length ? (
-              <ul className={`ps-gallery ps-gallery--${layout}`} aria-label={t('showcase.gallery') || undefined}>
+              <ul className={`ps-gallery ps-gallery--${layout}${photos.length === 1 ? ' ps-gallery--one' : ''}`} aria-label={t('showcase.gallery') || undefined}>
                 {shown.map((ph, i) => (
                   <li key={ph.url}>
                     <a className="ps-photo" href={ph.url} target="_blank" rel="noopener" aria-label={t('showcase.zoom', { number: i + 1 }) || undefined}>
